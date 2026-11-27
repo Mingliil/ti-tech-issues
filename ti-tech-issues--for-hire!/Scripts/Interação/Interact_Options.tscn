@@ -7,6 +7,7 @@
 viewport_path = NodePath("Sprite3D/SubViewport")
 
 [node name="IntOptionsRoot" type="Node3D" unique_id=195719528]
+transform = Transform3D(0.53, 0, 0, 0, 0.53, 0, 0, 0, 0.53, 0, 0, 0)
 script = ExtResource("2_hrelr")
 
 [node name="Sprite3D" type="Sprite3D" parent="." unique_id=1056249116]
