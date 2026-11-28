@@ -2,24 +2,43 @@
 
 [ext_resource type="Script" uid="uid://d3jm3ce5t5501" path="res://MainMenu/mainMenuHndlr.gd" id="1_wwny6"]
 [ext_resource type="PackedScene" uid="uid://d4h2gj3j42yv" path="res://MainMenu/MainMenuBG1.tscn" id="2_uxahh"]
-[ext_resource type="Texture2D" uid="uid://lk70ue5xs3as" path="res://Images/xpstyle.png" id="4_m850q"]
+[ext_resource type="Script" uid="uid://ddgl20taj8dec" path="res://MainMenu/buttonData.gd" id="3_w7lsv"]
 [ext_resource type="Texture2D" uid="uid://cldtqbwbb0j3f" path="res://Images/logo.png" id="9_nbmpx"]
 [ext_resource type="FontFile" uid="uid://dot0kx1q7xcgj" path="res://backup/Objetos/Software/OS-DOORS/CMD/VCR_OSD_MONO_1.001.ttf" id="9_rc8so"]
+
+[sub_resource type="Resource" id="Resource_koqlh"]
+script = ExtResource("3_w7lsv")
+ButtonName = "Continuar"
+metadata/_custom_type_script = "uid://ddgl20taj8dec"
+
+[sub_resource type="Resource" id="Resource_827se"]
+script = ExtResource("3_w7lsv")
+ButtonName = "Carregar Jogo"
+metadata/_custom_type_script = "uid://ddgl20taj8dec"
+
+[sub_resource type="Resource" id="Resource_nbmpx"]
+script = ExtResource("3_w7lsv")
+ButtonName = "Novo Jogo"
+metadata/_custom_type_script = "uid://ddgl20taj8dec"
+
+[sub_resource type="Resource" id="Resource_rc8so"]
+script = ExtResource("3_w7lsv")
+ButtonName = "Configurações"
+metadata/_custom_type_script = "uid://ddgl20taj8dec"
+
+[sub_resource type="Resource" id="Resource_40bkr"]
+script = ExtResource("3_w7lsv")
+ButtonName = "Créditos"
+metadata/_custom_type_script = "uid://ddgl20taj8dec"
+
+[sub_resource type="Resource" id="Resource_3pvhg"]
+script = ExtResource("3_w7lsv")
+ButtonName = "Sair"
+metadata/_custom_type_script = "uid://ddgl20taj8dec"
 
 [sub_resource type="Theme" id="Theme_rc8so"]
 default_font = ExtResource("9_rc8so")
 default_font_size = 33
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_sn0t7"]
-atlas = ExtResource("4_m850q")
-region = Rect2(20.897635, 47.004276, 86.10883, 21.910091)
-
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_riqys"]
-texture = SubResource("AtlasTexture_sn0t7")
-texture_margin_left = 4.0
-texture_margin_top = 4.0
-texture_margin_right = 4.0
-texture_margin_bottom = 4.0
 
 [sub_resource type="Environment" id="Environment_riqys"]
 background_mode = 1
@@ -32,6 +51,7 @@ volumetric_fog_albedo = Color(0, 0, 0, 1)
 transform = Transform3D(1.485, 0, 0, 0, 1.485, 0, 0, 0, 1.485, 0, 0, 0)
 script = ExtResource("1_wwny6")
 Backgrounds = Array[PackedScene]([ExtResource("2_uxahh")])
+ButtonsData = Array[ExtResource("3_w7lsv")]([SubResource("Resource_koqlh"), SubResource("Resource_827se"), SubResource("Resource_nbmpx"), SubResource("Resource_rc8so"), SubResource("Resource_40bkr"), SubResource("Resource_3pvhg")])
 
 [node name="Control" type="Control" parent="." unique_id=633639307]
 layout_mode = 3
@@ -54,81 +74,9 @@ theme_override_constants/margin_top = 15
 theme_override_constants/margin_right = 15
 theme_override_constants/margin_bottom = 15
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Control/MarginContainer" unique_id=1263918773]
+[node name="ButtonSlots" type="VBoxContainer" parent="Control/MarginContainer" unique_id=1263918773]
 propagate_maximum_size = false
 layout_mode = 2
-
-[node name="MarginContainer" type="MarginContainer" parent="Control/MarginContainer/VBoxContainer" unique_id=1996236563]
-layout_mode = 2
-theme_override_constants/margin_left = 15
-theme_override_constants/margin_top = 15
-theme_override_constants/margin_right = 15
-theme_override_constants/margin_bottom = 15
-
-[node name="PanelContainer" type="PanelContainer" parent="Control/MarginContainer/VBoxContainer/MarginContainer" unique_id=677933459]
-layout_mode = 2
-theme_override_styles/panel = SubResource("StyleBoxTexture_riqys")
-
-[node name="NovoJogo" type="Button" parent="Control/MarginContainer/VBoxContainer/MarginContainer/PanelContainer" unique_id=835441785]
-layout_mode = 2
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-text = "Novo Jogo"
-flat = true
-alignment = 0
-
-[node name="MarginContainer3" type="MarginContainer" parent="Control/MarginContainer/VBoxContainer" unique_id=1596229821]
-layout_mode = 2
-theme_override_constants/margin_left = 15
-theme_override_constants/margin_top = 15
-theme_override_constants/margin_right = 15
-theme_override_constants/margin_bottom = 15
-
-[node name="PanelContainer" type="PanelContainer" parent="Control/MarginContainer/VBoxContainer/MarginContainer3" unique_id=269237494]
-layout_mode = 2
-theme_override_styles/panel = SubResource("StyleBoxTexture_riqys")
-
-[node name="Config" type="Button" parent="Control/MarginContainer/VBoxContainer/MarginContainer3/PanelContainer" unique_id=852871157]
-layout_mode = 2
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-text = "Configurações"
-flat = true
-alignment = 0
-
-[node name="MarginContainer2" type="MarginContainer" parent="Control/MarginContainer/VBoxContainer" unique_id=215372518]
-layout_mode = 2
-theme_override_constants/margin_left = 15
-theme_override_constants/margin_top = 15
-theme_override_constants/margin_right = 15
-theme_override_constants/margin_bottom = 15
-
-[node name="PanelContainer" type="PanelContainer" parent="Control/MarginContainer/VBoxContainer/MarginContainer2" unique_id=1348057497]
-layout_mode = 2
-theme_override_styles/panel = SubResource("StyleBoxTexture_riqys")
-
-[node name="Creditos" type="Button" parent="Control/MarginContainer/VBoxContainer/MarginContainer2/PanelContainer" unique_id=386488518]
-layout_mode = 2
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-text = "Creditos"
-flat = true
-alignment = 0
-
-[node name="MarginContainer4" type="MarginContainer" parent="Control/MarginContainer/VBoxContainer" unique_id=304344567]
-layout_mode = 2
-theme_override_constants/margin_left = 15
-theme_override_constants/margin_top = 15
-theme_override_constants/margin_right = 15
-theme_override_constants/margin_bottom = 15
-
-[node name="PanelContainer" type="PanelContainer" parent="Control/MarginContainer/VBoxContainer/MarginContainer4" unique_id=1870018162]
-layout_mode = 2
-theme_override_styles/panel = SubResource("StyleBoxTexture_riqys")
-
-[node name="Sair" type="Button" parent="Control/MarginContainer/VBoxContainer/MarginContainer4/PanelContainer" unique_id=977117285]
-layout_mode = 2
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-text = "Sair"
-flat = true
-alignment = 0
 
 [node name="TextureRect" type="TextureRect" parent="Control" unique_id=677830256]
 layout_mode = 0

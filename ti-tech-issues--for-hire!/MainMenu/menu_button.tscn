@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://k8hywxh8sc6t"]
+
+[ext_resource type="Texture2D" uid="uid://lk70ue5xs3as" path="res://Images/xpstyle.png" id="1_yv61x"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sn0t7"]
+atlas = ExtResource("1_yv61x")
+region = Rect2(20.897635, 47.004276, 86.10883, 21.910091)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_riqys"]
+texture = SubResource("AtlasTexture_sn0t7")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[node name="MenuButton" type="MarginContainer" unique_id=937735790]
+theme_override_constants/margin_left = 15
+theme_override_constants/margin_top = 15
+theme_override_constants/margin_right = 15
+theme_override_constants/margin_bottom = 15
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=228709119]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_riqys")
+
+[node name="Int" type="Button" parent="PanelContainer" unique_id=654007762]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Novo Jogo"
+flat = true
+alignment = 0
