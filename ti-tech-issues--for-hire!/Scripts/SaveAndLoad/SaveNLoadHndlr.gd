@@ -1,22 +1,25 @@
 extends Node
-const SAVE_PATH = "user://TIForHireSaveFile.json"
+@onready var directory = DirAccess.open("user://")
+var maxSavesSlots: int = 3
+var allSaveFiles: Array[SaveDataResource]
 
-var saveNodes
-var Player
-func save():
-	var save_dict = {
-		"fileShowInfo":[
-			{
-				"SaveSlot":0,
-				"SaveName":"",
-				"SaveHours":0,
-				"CurrentPlace":"",
-				"MoneyAmount":0
-			}],
-		"filename" : get_scene_file_path(),
-		"parent" : get_parent().get_path(),
-		"pos_x" : Player.position.x, # Vector2 is not supported by JSON
-		"pos_y" : Player.position.y
-		
-	}
-	return save_dict
+func _ready() -> void:
+	if !directory.dir_exists("saves"):
+		directory.make_dir("saves")
+
+
+
+func saveSave() ->void:
+	
+	if GeralGameHndl.currentSaveData.SaveSlot == -1:
+		GeralGameHndl.currentSaveData.SaveSlot = DirAccess.get_files_at("user://saves").size()
+	var SavePath = "user://saves/" + "SaveN%s" %GeralGameHndl.currentSaveData.SaveSlot +".tres"
+	
+	ResourceSaver.save(GeralGameHndl.currentSaveData, SavePath)
+	
+
+func readSaves() ->Array:
+	return DirAccess.get_files_at("user://saves")
+	
+func LoadSave() ->void:
+	pass

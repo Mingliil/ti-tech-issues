@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://dh30e70015kxo"]
+
+[ext_resource type="FontFile" uid="uid://dq5rd7mv5idq3" path="res://backup/Objetos/Software/OS-DOORS/CMD/windows-xp-tahoma.ttf" id="1_0epi8"]
+[ext_resource type="Texture2D" uid="uid://mo5fy1m6vyo6" path="res://Images/buttons.tres" id="2_ur0ex"]
+[ext_resource type="Texture2D" uid="uid://c0mon1pvvx03o" path="res://Images/closebutton.png" id="3_e072i"]
+[ext_resource type="Texture2D" uid="uid://cvc45t1eg47ou" path="res://Images/xp.png" id="4_6u7ko"]
+[ext_resource type="Script" uid="uid://g88o3gt6lqsl" path="res://MainMenu/windows/saves_window.gd" id="5_0epi8"]
+
+[sub_resource type="Theme" id="Theme_86ap7"]
+default_font = ExtResource("1_0epi8")
+default_font_size = 32
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_20728"]
+atlas = ExtResource("3_e072i")
+region = Rect2(0, 0, 21, 21)
+margin = Rect2(-4, 0, 0, 0)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_8imwq"]
+texture = ExtResource("4_6u7ko")
+texture_margin_left = 3.0
+texture_margin_top = 30.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+expand_margin_left = 3.0
+expand_margin_top = 30.0
+expand_margin_right = 3.0
+expand_margin_bottom = 3.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_475nj"]
+bg_color = Color(0.9254902, 0.9137255, 0.84705883, 1)
+
+[node name="SavesWindow" type="Window" unique_id=1217592147]
+oversampling_override = 1.0
+initial_position = 2
+size = Vector2i(890, 480)
+theme = SubResource("Theme_86ap7")
+theme_override_icons/close = ExtResource("2_ur0ex")
+theme_override_icons/close_pressed = SubResource("AtlasTexture_20728")
+theme_override_styles/embedded_border = SubResource("StyleBoxTexture_8imwq")
+script = ExtResource("5_0epi8")
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=835641243]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_475nj")
+
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer" unique_id=1022563306]
+layout_mode = 2
+theme_override_constants/margin_left = 15
+theme_override_constants/margin_top = 15
+theme_override_constants/margin_right = 15
+theme_override_constants/margin_bottom = 15
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/MarginContainer" unique_id=1377248605]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=2059322553]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Jogos Salvos"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ScrollContainer" type="ScrollContainer" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=648393708]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+vertical_scroll_mode = 0
+
+[node name="SavesSpot" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer/ScrollContainer" unique_id=1134987411]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+alignment = 1

@@ -21,29 +21,43 @@ func loadBG()->void:
 	backGroundNode.get_node("Camera").current = true
 
 func loadButtons()->void:
-	for i in ButtonsData.size():
+	var removeLoadandContinue = 0
+	if SaveNLoadHndlr.readSaves().size() == 0:
+		removeLoadandContinue = 2
+	for i in ButtonsData.size()-removeLoadandContinue:
 		var button = ButtonPreload.instantiate()
-		button.get_node("PanelContainer/Int").text = ButtonsData[i].ButtonName
+		var realbutton: Button = button.get_node("Int")
+		realbutton.text = ButtonsData[i+removeLoadandContinue].ButtonName
+		realbutton.connect("pressed",Callable(self, ButtonsData[i+removeLoadandContinue].ButtonFunc))
 		buttonSlots.add_child(button)
 
 func new_save()->void:
+	quitOpenWindows()
+	MenuWindows.add_child(buttonWindows[1].instantiate())
 	
-	pass
+
 func load_save()->void:
-	
+	quitOpenWindows()
+	var window = buttonWindows[2].instantiate()
+	MenuWindows.add_child(window)
 	pass
 func continue_last_save()->void:
+	quitOpenWindows()
 	
 	pass
 func options()->void:
-	
+	quitOpenWindows()
+	pass
+func creditos()->void:
+	quitOpenWindows()
 	pass
 func quit_game()->void:
-	
-	pass
-
-
-func _on_sair_pressed() -> void:
+	quitOpenWindows()
 	var window = buttonWindows[0].instantiate()
-	add_child(window)
+	MenuWindows.add_child(window)
 	pass # Replace with function body.
+
+func quitOpenWindows()->void:
+	if MenuWindows.get_child_count()>0:
+		for i in MenuWindows.get_child_count():
+			MenuWindows.get_child(i).queue_free()

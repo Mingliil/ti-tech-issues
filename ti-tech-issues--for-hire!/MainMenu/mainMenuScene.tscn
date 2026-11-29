@@ -3,37 +3,46 @@
 [ext_resource type="Script" uid="uid://d3jm3ce5t5501" path="res://MainMenu/mainMenuHndlr.gd" id="1_wwny6"]
 [ext_resource type="PackedScene" uid="uid://d4h2gj3j42yv" path="res://MainMenu/MainMenuBG1.tscn" id="2_uxahh"]
 [ext_resource type="Script" uid="uid://ddgl20taj8dec" path="res://MainMenu/buttonData.gd" id="3_w7lsv"]
+[ext_resource type="PackedScene" uid="uid://dinpwqmufqf7q" path="res://MainMenu/windows/quit_window.tscn" id="4_w7lsv"]
+[ext_resource type="PackedScene" uid="uid://dlewdohd3fe0n" path="res://MainMenu/windows/new_gameWindow.tscn" id="5_koqlh"]
+[ext_resource type="PackedScene" uid="uid://dh30e70015kxo" path="res://MainMenu/windows/saves_window.tscn" id="6_827se"]
 [ext_resource type="Texture2D" uid="uid://cldtqbwbb0j3f" path="res://Images/logo.png" id="9_nbmpx"]
 [ext_resource type="FontFile" uid="uid://dot0kx1q7xcgj" path="res://backup/Objetos/Software/OS-DOORS/CMD/VCR_OSD_MONO_1.001.ttf" id="9_rc8so"]
 
 [sub_resource type="Resource" id="Resource_koqlh"]
 script = ExtResource("3_w7lsv")
 ButtonName = "Continuar"
+ButtonFunc = "continue_last_save"
 metadata/_custom_type_script = "uid://ddgl20taj8dec"
 
 [sub_resource type="Resource" id="Resource_827se"]
 script = ExtResource("3_w7lsv")
 ButtonName = "Carregar Jogo"
+ButtonFunc = "load_save"
 metadata/_custom_type_script = "uid://ddgl20taj8dec"
 
 [sub_resource type="Resource" id="Resource_nbmpx"]
 script = ExtResource("3_w7lsv")
 ButtonName = "Novo Jogo"
+ButtonFunc = "new_save"
 metadata/_custom_type_script = "uid://ddgl20taj8dec"
 
 [sub_resource type="Resource" id="Resource_rc8so"]
 script = ExtResource("3_w7lsv")
 ButtonName = "Configurações"
+ButtonFunc = "options"
 metadata/_custom_type_script = "uid://ddgl20taj8dec"
 
 [sub_resource type="Resource" id="Resource_40bkr"]
 script = ExtResource("3_w7lsv")
 ButtonName = "Créditos"
+ButtonFunc = "creditos"
 metadata/_custom_type_script = "uid://ddgl20taj8dec"
 
 [sub_resource type="Resource" id="Resource_3pvhg"]
 script = ExtResource("3_w7lsv")
 ButtonName = "Sair"
+ButtonFunc = "quit_game"
 metadata/_custom_type_script = "uid://ddgl20taj8dec"
 
 [sub_resource type="Theme" id="Theme_rc8so"]
@@ -52,6 +61,7 @@ transform = Transform3D(1.485, 0, 0, 0, 1.485, 0, 0, 0, 1.485, 0, 0, 0)
 script = ExtResource("1_wwny6")
 Backgrounds = Array[PackedScene]([ExtResource("2_uxahh")])
 ButtonsData = Array[ExtResource("3_w7lsv")]([SubResource("Resource_koqlh"), SubResource("Resource_827se"), SubResource("Resource_nbmpx"), SubResource("Resource_rc8so"), SubResource("Resource_40bkr"), SubResource("Resource_3pvhg")])
+buttonWindows = Array[PackedScene]([ExtResource("4_w7lsv"), ExtResource("5_koqlh"), ExtResource("6_827se")])
 
 [node name="Control" type="Control" parent="." unique_id=633639307]
 layout_mode = 3
@@ -87,6 +97,11 @@ offset_bottom = 163.0
 texture = ExtResource("9_nbmpx")
 expand_mode = 1
 stretch_mode = 4
+
+[node name="MenuWindows" type="Control" parent="Control" unique_id=1601639838]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1785094732]
 environment = SubResource("Environment_riqys")

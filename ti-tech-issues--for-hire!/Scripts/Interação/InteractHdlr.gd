@@ -97,7 +97,6 @@ func get_mouse_world_pos(mouse:Vector2):
 	var result = space.intersect_ray(params)
 	if result.is_empty() == false:
 		obj_looking = result.collider
-		print(obj_looking)
 		if "obj_vars" in obj_looking and !grabbed_object:
 			if obj_looking.obj_vars.pickable or obj_looking.obj_vars.interactble:
 				show_interact_options()

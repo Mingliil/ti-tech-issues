@@ -1,0 +1,126 @@
+[gd_scene format=3 uid="uid://bpaqr8duxwdmt"]
+
+[ext_resource type="FontFile" uid="uid://dot0kx1q7xcgj" path="res://backup/Objetos/Software/OS-DOORS/CMD/VCR_OSD_MONO_1.001.ttf" id="1_dii2b"]
+[ext_resource type="Texture2D" uid="uid://c6o185xhfbmx8" path="res://Images/old-program-windows-set-with-isolated-images-retro-computer-app-interface-with-colorful-icons-button/2211.i309.047.P.m012.c33.old program windows set.png" id="1_qkxdk"]
+[ext_resource type="Theme" uid="uid://b4vv7ysa2ilx1" path="res://MainMenu/windows/scroll.tres" id="3_qhk6k"]
+
+[sub_resource type="Theme" id="Theme_b2rj7"]
+default_font = ExtResource("1_dii2b")
+default_font_size = 18
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_wgirb"]
+texture = ExtResource("1_qkxdk")
+texture_margin_left = 10.0
+texture_margin_top = 9.0
+texture_margin_right = 10.0
+texture_margin_bottom = 10.0
+region_rect = Rect2(3388, 966, 1539, 839)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cb0ak"]
+texture = ExtResource("1_qkxdk")
+region_rect = Rect2(3487, 992, 1058, 97)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sn0t7"]
+atlas = ExtResource("1_qkxdk")
+region = Rect2(4349, 2473, 457, 167)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_5848r"]
+texture = SubResource("AtlasTexture_sn0t7")
+texture_margin_left = 9.0
+texture_margin_top = 9.0
+texture_margin_right = 9.0
+texture_margin_bottom = 9.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bi8fr"]
+atlas = ExtResource("1_qkxdk")
+region = Rect2(3868, 2473, 457, 167)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_lg4pa"]
+texture = SubResource("AtlasTexture_bi8fr")
+texture_margin_left = 9.0
+texture_margin_top = 9.0
+texture_margin_right = 9.0
+texture_margin_bottom = 9.0
+
+[node name="SaveHeader" type="MarginContainer" unique_id=2026279142]
+offset_right = 191.0
+offset_bottom = 356.0
+theme = SubResource("Theme_b2rj7")
+theme_override_constants/margin_left = 15
+theme_override_constants/margin_top = 15
+theme_override_constants/margin_right = 15
+theme_override_constants/margin_bottom = 15
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=1377154290]
+clip_contents = true
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_wgirb")
+
+[node name="MarginContainer2" type="MarginContainer" parent="PanelContainer" unique_id=1062806934]
+layout_mode = 2
+theme_override_constants/margin_left = 3
+theme_override_constants/margin_top = 3
+theme_override_constants/margin_right = 3
+theme_override_constants/margin_bottom = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/MarginContainer2" unique_id=500668076]
+layout_mode = 2
+
+[node name="SaveSlot" type="Label" parent="PanelContainer/MarginContainer2/VBoxContainer" unique_id=503537895]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 42
+theme_override_styles/normal = SubResource("StyleBoxTexture_cb0ak")
+text = "Save 1"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SaveName" type="Label" parent="PanelContainer/MarginContainer2/VBoxContainer" unique_id=519837796]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxTexture_cb0ak")
+text = "SaveName"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RichTextLabel" type="RichTextLabel" parent="PanelContainer/MarginContainer2/VBoxContainer" unique_id=1173176944]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+size_flags_vertical = 3
+theme = ExtResource("3_qhk6k")
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+text = "
+Tempo de Jogo:
+Lugar atual:
+Dinheiro: 
+Horário:"
+
+[node name="M" type="Label" parent="PanelContainer/MarginContainer2/VBoxContainer" unique_id=1810619621]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 22
+text = "Modo de Jogo:"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Gamemode" type="Label" parent="PanelContainer/MarginContainer2/VBoxContainer" unique_id=1650746642]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 22
+text = "GAMEMODE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Selecionar" type="Button" parent="PanelContainer/MarginContainer2/VBoxContainer" unique_id=1306942098]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0.22094122, 0.22094145, 0.22094199, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.22094122, 0.22094145, 0.22094199, 1)
+theme_override_styles/normal = SubResource("StyleBoxTexture_5848r")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_lg4pa")
+theme_override_styles/hover = SubResource("StyleBoxTexture_5848r")
+text = "Selecionar"

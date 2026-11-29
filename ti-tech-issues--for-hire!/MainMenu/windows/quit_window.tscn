@@ -131,5 +131,6 @@ theme_override_styles/normal = SubResource("StyleBoxTexture_475nj")
 theme_override_styles/pressed = SubResource("StyleBoxTexture_wvus2")
 text = "Não"
 
+[connection signal="close_requested" from="." to="." method="_on_close_requested"]
 [connection signal="pressed" from="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/Sim" to="." method="_on_sim"]
 [connection signal="pressed" from="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer2/Não" to="." method="_on_não"]
