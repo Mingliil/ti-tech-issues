@@ -46,9 +46,11 @@ func continue_last_save()->void:
 	
 	pass
 func options()->void:
+	
 	quitOpenWindows()
 	pass
 func creditos()->void:
+	
 	quitOpenWindows()
 	pass
 func quit_game()->void:

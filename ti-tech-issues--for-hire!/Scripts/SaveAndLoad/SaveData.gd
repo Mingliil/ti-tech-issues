@@ -15,5 +15,5 @@ class_name SaveDataResource
 @export var LastPlayedSave: bool = true
 @export var SaveDataDateCreated: String 
 @export var PlayerPos: Vector3
-@export var PlayerInv: Array[InventoryData]
+@export var PlayerInv: InventoryData
 @export var PlayerSanity: float = 100.00

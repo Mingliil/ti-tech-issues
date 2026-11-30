@@ -83,6 +83,8 @@ func _input(event: InputEvent) -> void:
 
 
 func get_mouse_world_pos(mouse:Vector2):
+	if GeralGameHndl.CurrentGameState == GeralGameHndl.GameState.Loading:
+		return
 	#The physics state of the world
 	var space = get_world_3d().direct_space_state
 	#start and end world positions for the ray
