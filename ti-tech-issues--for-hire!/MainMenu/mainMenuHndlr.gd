@@ -43,7 +43,7 @@ func load_save()->void:
 	pass
 func continue_last_save()->void:
 	quitOpenWindows()
-	
+	SaveNLoadHndlr.LoadSave("latest")
 	pass
 func options()->void:
 	

@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://10txa2muxr3r" path="res://backup/Objetos/LampadaDeParede.tscn" id="4_j3n11"]
 [ext_resource type="PackedScene" uid="uid://dylyqmowv44jk" path="res://backup/Objetos/corda.tscn" id="5_0qxef"]
 [ext_resource type="PackedScene" uid="uid://cwax6lsj3jffr" path="res://backup/Objetos/lampada.tscn" id="6_hr2cd"]
+[ext_resource type="PackedScene" uid="uid://bu2dj6lpgmw3i" path="res://backup/Objetos/controle.tscn" id="7_3virq"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ac2yv"]
 albedo_texture = ExtResource("1_hgupb")
@@ -162,3 +163,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.368961, 0, 0)
 [node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1753208610]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.02960205, -1.8192265, -0.3126831)
 shape = SubResource("BoxShape3D_bhunq")
+
+[node name="Controle" parent="." unique_id=603549041 instance=ExtResource("7_3virq")]
+script = null

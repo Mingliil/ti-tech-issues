@@ -4,7 +4,8 @@
 [ext_resource type="Texture2D" uid="uid://mo5fy1m6vyo6" path="res://Images/buttons.tres" id="2_ur0ex"]
 [ext_resource type="Texture2D" uid="uid://c0mon1pvvx03o" path="res://Images/closebutton.png" id="3_e072i"]
 [ext_resource type="Texture2D" uid="uid://cvc45t1eg47ou" path="res://Images/xp.png" id="4_6u7ko"]
-[ext_resource type="Script" uid="uid://g88o3gt6lqsl" path="res://MainMenu/windows/saves_window.gd" id="5_0epi8"]
+[ext_resource type="Script" uid="uid://g88o3gt6lqsl" path="res://Scripts/SaveAndLoad/saves_window.gd" id="5_0epi8"]
+[ext_resource type="Theme" uid="uid://b4vv7ysa2ilx1" path="res://MainMenu/windows/scroll.tres" id="6_ikkr1"]
 
 [sub_resource type="Theme" id="Theme_86ap7"]
 default_font = ExtResource("1_0epi8")
@@ -49,9 +50,7 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_475nj")
 
 [node name="MarginContainer" type="MarginContainer" parent="PanelContainer" unique_id=1022563306]
 layout_mode = 2
-theme_override_constants/margin_left = 15
 theme_override_constants/margin_top = 15
-theme_override_constants/margin_right = 15
 theme_override_constants/margin_bottom = 15
 
 [node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/MarginContainer" unique_id=1377248605]
@@ -68,6 +67,7 @@ vertical_alignment = 1
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
+theme = ExtResource("6_ikkr1")
 vertical_scroll_mode = 0
 
 [node name="SavesSpot" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer/ScrollContainer" unique_id=1134987411]
@@ -75,3 +75,5 @@ layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 alignment = 1
+
+[connection signal="close_requested" from="." to="." method="_on_close_requested"]

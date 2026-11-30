@@ -2,10 +2,6 @@
 
 [ext_resource type="Texture2D" uid="uid://c6o185xhfbmx8" path="res://Images/old-program-windows-set-with-isolated-images-retro-computer-app-interface-with-colorful-icons-button/2211.i309.047.P.m012.c33.old program windows set.png" id="1_1untl"]
 
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_bhunq"]
-texture = ExtResource("1_1untl")
-region_rect = Rect2(547, 927, 820, 126)
-
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1untl"]
 texture = ExtResource("1_1untl")
 texture_margin_left = 6.0
@@ -34,7 +30,15 @@ region_rect = Rect2(7655, 339, 80, 1263)
 texture = ExtResource("1_1untl")
 region_rect = Rect2(7655, 258, 80, 1423)
 
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_bhunq"]
+texture = ExtResource("1_1untl")
+region_rect = Rect2(547, 927, 820, 126)
+
 [resource]
+HScrollBar/styles/grabber = SubResource("StyleBoxTexture_1untl")
+HScrollBar/styles/grabber_pressed = SubResource("StyleBoxTexture_a5ymg")
+HScrollBar/styles/scroll = SubResource("StyleBoxTexture_eg165")
+HScrollBar/styles/scroll_focus = SubResource("StyleBoxTexture_c6id7")
 LineEdit/styles/focus = SubResource("StyleBoxTexture_bhunq")
 LineEdit/styles/normal = SubResource("StyleBoxTexture_bhunq")
 LineEdit/styles/read_only = SubResource("StyleBoxTexture_bhunq")

@@ -20,7 +20,8 @@ func load_scene(_scene_path: String, Pos: Vector3) -> void:
 	
 	
 	if get_tree().get_first_node_in_group("PLAYER"):
-		
+		var playerInv: InventoryData = get_tree().get_first_node_in_group("PLAYER").Inventory
+		GeralGameHndl.currentSaveData.PlayerInv = playerInv.duplicate(true)
 	var new_load_screen = loading_screen.instantiate()
 	add_child(new_load_screen)
 	proguess_changed.connect(new_load_screen._on_proguess_changed)
@@ -46,8 +47,12 @@ func _process(delta: float) -> void:
 			get_tree().change_scene_to_packed(loaded_resource)
 			
 			
-			var player = playerPreload.instantiate()
-			
+			var player: CharacterBody3D = playerPreload.instantiate()
+			if GeralGameHndl.currentSaveData.PlayerInv:
+				player.Inventory = GeralGameHndl.currentSaveData.PlayerInv.duplicate()
+			print(get_tree().root)
+			player.position = SpawnPos
+			player.get_node("Head/Cam").current = true
 			get_tree().root.add_child(player)
 			load_finished.emit()
 			GeralGameHndl.CurrentGameState = GeralGameHndl.GameState.Normal

@@ -5,7 +5,7 @@
 [ext_resource type="Script" uid="uid://ddgl20taj8dec" path="res://MainMenu/buttonData.gd" id="3_w7lsv"]
 [ext_resource type="PackedScene" uid="uid://dinpwqmufqf7q" path="res://MainMenu/windows/quit_window.tscn" id="4_w7lsv"]
 [ext_resource type="PackedScene" uid="uid://dlewdohd3fe0n" path="res://MainMenu/windows/new_gameWindow.tscn" id="5_koqlh"]
-[ext_resource type="PackedScene" uid="uid://dh30e70015kxo" path="res://MainMenu/windows/saves_window.tscn" id="6_827se"]
+[ext_resource type="PackedScene" uid="uid://dh30e70015kxo" path="res://Scripts/SaveAndLoad/saves_window.tscn" id="6_827se"]
 [ext_resource type="Texture2D" uid="uid://cldtqbwbb0j3f" path="res://Images/logo.png" id="9_nbmpx"]
 [ext_resource type="FontFile" uid="uid://dot0kx1q7xcgj" path="res://backup/Objetos/Software/OS-DOORS/CMD/VCR_OSD_MONO_1.001.ttf" id="9_rc8so"]
 

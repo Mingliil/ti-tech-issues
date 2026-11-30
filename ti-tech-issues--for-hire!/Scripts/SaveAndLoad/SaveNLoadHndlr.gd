@@ -20,6 +20,23 @@ func saveSave() ->void:
 
 func readSaves() ->Array:
 	return DirAccess.get_files_at("user://saves")
-	
-func LoadSave() ->void:
-	pass
+
+func LoadSave(SaveFilePath: String) ->void:
+	var save
+	if SaveFilePath == "latest":
+		var allSaves = readSaves()
+		var modifiedTime: int = 0
+		var LatestSave:String
+		print(allSaves)
+		for i in allSaves.size():
+			if modifiedTime < FileAccess.get_modified_time("user://saves/%s" %allSaves[i]):
+				modifiedTime = FileAccess.get_modified_time("user://saves/%s" %allSaves[i])
+				LatestSave = "user://saves/%s"%allSaves[i]
+		SaveFilePath = LatestSave
+	else:
+		save = ResourceLoader.load(SaveFilePath).duplicate(true)
+	GeralGameHndl.currentSaveData = save
+
+
+func deleteSave(SaveFilePath: String)-> void:
+	DirAccess.remove_absolute(SaveFilePath)

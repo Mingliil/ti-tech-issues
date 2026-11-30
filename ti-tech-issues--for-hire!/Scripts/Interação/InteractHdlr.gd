@@ -105,19 +105,19 @@ func get_mouse_world_pos(mouse:Vector2):
 				last_obj_looking = obj_looking
 
 func show_interact_options() -> void:
-		#if !obj_looking.get_node(objOptName) and GeralGameHndl.CurrentGameState == GeralGameHndl.GameState.Normal or GeralGameHndl.CurrentGameState == GeralGameHndl.GameState.MainMenu:
-			#var i: Node = IntOptPreload.instantiate()
-			#obj_looking.add_child(i)
-			#objOptName = i.name
-		#elif player.currentState == player.States.Interagindo:
-			#if obj_looking and obj_looking.get_node(objOptName):
-				#obj_looking.get_node(objOptName).queue_free()
-		#else:
-			#if last_obj_looking:
-				#if last_obj_looking != obj_looking:
-					#if last_obj_looking.get_node(objOptName):
-						#last_obj_looking.get_node(objOptName).queue_free()
-			pass
+	if GeralGameHndl.CurrentGameState == GeralGameHndl.GameState.Normal:
+		if !obj_looking.get_node(objOptName) and GeralGameHndl.CurrentGameState == GeralGameHndl.GameState.Normal or GeralGameHndl.CurrentGameState == GeralGameHndl.GameState.MainMenu:
+			var i: Node = IntOptPreload.instantiate()
+			obj_looking.add_child(i)
+			objOptName = i.name
+		elif player.currentState == player.States.Interagindo:
+			if obj_looking and obj_looking.get_node(objOptName):
+				obj_looking.get_node(objOptName).queue_free()
+		else:
+			if last_obj_looking:
+				if last_obj_looking != obj_looking:
+					if last_obj_looking.get_node(objOptName):
+						last_obj_looking.get_node(objOptName).queue_free()
 
 #Get the position in the world you want to object to follow
 func get_grab_position():

@@ -20,8 +20,10 @@ func _ready() -> void:
 			saveHeader.get_node("PanelContainer/MarginContainer2/VBoxContainer/Gamemode").text = savefile.Gamemode
 			var desc: RichTextLabel = saveHeader.get_node("PanelContainer/MarginContainer2/VBoxContainer/RichTextLabel")
 			desc.text = "Tempo de Jogo: %s\n" %savefile.SaveTime + "Lugar Atual: %s\n" %savefile.CurrentPlace + "Dinheiro: %s\n" %savefile.MoneyAmount + "Horário: %s\n" %savefile.InGameTime
+			saveHeader.SaveFilePath = saves[i]
 			Saves.add_child(saveHeader)
 			pass
+
 
 func _on_close_requested() -> void:
 	queue_free()
