@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://c6258yrwafblg"]
 
-[ext_resource type="Script" uid="uid://o7kqtmpqbgm5" path="res://GuiUi/pauseMenuHndlr.gd" id="1_4jg2x"]
+[ext_resource type="Theme" uid="uid://b4vv7ysa2ilx1" path="res://Menus/MainMenu/windows/scroll.tres" id="1_co4vu"]
+[ext_resource type="Script" uid="uid://o7kqtmpqbgm5" path="res://Menus/pauseMenu/pauseMenuHndlr.gd" id="1_iq0gg"]
 
 [node name="PauseMenu" type="Control" unique_id=379642656]
 layout_mode = 3
@@ -9,7 +10,8 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_4jg2x")
+theme = ExtResource("1_co4vu")
+script = ExtResource("1_iq0gg")
 
 [node name="PanelContainer" type="PanelContainer" parent="." unique_id=1940873675]
 layout_mode = 0

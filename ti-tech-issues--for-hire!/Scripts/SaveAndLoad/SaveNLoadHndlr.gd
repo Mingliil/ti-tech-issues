@@ -39,4 +39,5 @@ func LoadSave(SaveFilePath: String) ->void:
 
 
 func deleteSave(SaveFilePath: String)-> void:
-	DirAccess.remove_absolute(SaveFilePath)
+	var dir = DirAccess.open("user://saves/")
+	dir.remove(SaveFilePath)

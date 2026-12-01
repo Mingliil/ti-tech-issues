@@ -27,8 +27,12 @@ func createNewSave(gamemode: GamemodeDataResource)-> void:
 func startGame(saveName: String)->void:
 	GeralGameHndl.currentSaveData.SaveName = saveName
 	SaveNLoadHndlr.saveSave()
-	SceneLoader.load_scene("uid://cg7f0of57tlju", Vector3(0,0,0))
-	print(GeralGameHndl)
+	if GeralGameHndl.currentSaveData.Gamemode == "Aprendiz":
+		pass
+	else:
+		SceneLoader.load_scene("uid://cg7f0of57tlju", Vector3(0,0,0))
+	
+	print(GeralGameHndl.currentSaveData.Gamemode)
 
 func _on_close_requested() -> void:
 	queue_free()

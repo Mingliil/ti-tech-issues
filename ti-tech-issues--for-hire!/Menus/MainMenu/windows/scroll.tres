@@ -1,9 +1,10 @@
 [gd_resource type="Theme" format=3 uid="uid://b4vv7ysa2ilx1"]
 
-[ext_resource type="Texture2D" uid="uid://c6o185xhfbmx8" path="res://Images/old-program-windows-set-with-isolated-images-retro-computer-app-interface-with-colorful-icons-button/2211.i309.047.P.m012.c33.old program windows set.png" id="1_1untl"]
+[ext_resource type="Texture2D" uid="uid://c6o185xhfbmx8" path="res://Images/old-program-windows-set-with-isolated-images-retro-computer-app-interface-with-colorful-icons-button/2211.i309.047.P.m012.c33.old program windows set.png" id="1_1w6gq"]
+[ext_resource type="FontFile" uid="uid://dot0kx1q7xcgj" path="res://backup/Objetos/Software/OS-DOORS/CMD/VCR_OSD_MONO_1.001.ttf" id="2_jmshn"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1untl"]
-texture = ExtResource("1_1untl")
+texture = ExtResource("1_1w6gq")
 texture_margin_left = 6.0
 texture_margin_top = 4.0
 texture_margin_right = 6.0
@@ -11,7 +12,7 @@ texture_margin_bottom = 4.0
 region_rect = Rect2(7655, 2468, 80, 377)
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_a5ymg"]
-texture = ExtResource("1_1untl")
+texture = ExtResource("1_1w6gq")
 texture_margin_left = 6.0
 texture_margin_top = 4.0
 texture_margin_right = 6.0
@@ -19,7 +20,7 @@ texture_margin_bottom = 4.0
 region_rect = Rect2(7655, 2468, 80, 377)
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_eg165"]
-texture = ExtResource("1_1untl")
+texture = ExtResource("1_1w6gq")
 texture_margin_left = 5.0
 texture_margin_top = 5.0
 texture_margin_right = 5.0
@@ -27,18 +28,23 @@ texture_margin_bottom = 5.0
 region_rect = Rect2(7655, 339, 80, 1263)
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_c6id7"]
-texture = ExtResource("1_1untl")
+texture = ExtResource("1_1w6gq")
 region_rect = Rect2(7655, 258, 80, 1423)
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_bhunq"]
-texture = ExtResource("1_1untl")
+texture = ExtResource("1_1w6gq")
 region_rect = Rect2(547, 927, 820, 126)
 
 [resource]
+default_font = ExtResource("2_jmshn")
 HScrollBar/styles/grabber = SubResource("StyleBoxTexture_1untl")
 HScrollBar/styles/grabber_pressed = SubResource("StyleBoxTexture_a5ymg")
 HScrollBar/styles/scroll = SubResource("StyleBoxTexture_eg165")
 HScrollBar/styles/scroll_focus = SubResource("StyleBoxTexture_c6id7")
+LineEdit/colors/caret_color = Color(0, 0, 0, 1)
+LineEdit/colors/font_color = Color(0, 0, 0, 1)
+LineEdit/colors/font_outline_color = Color(1, 1, 1, 1)
+LineEdit/colors/font_selected_color = Color(1, 1, 1, 1)
 LineEdit/styles/focus = SubResource("StyleBoxTexture_bhunq")
 LineEdit/styles/normal = SubResource("StyleBoxTexture_bhunq")
 LineEdit/styles/read_only = SubResource("StyleBoxTexture_bhunq")

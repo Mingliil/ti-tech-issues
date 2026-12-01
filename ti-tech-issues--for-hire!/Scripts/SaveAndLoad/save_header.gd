@@ -13,12 +13,9 @@ func _ready() -> void:
 		realbutton.text = ButtonsData[i].ButtonName
 		realbutton.connect("pressed",Callable(self, ButtonsData[i].ButtonFunc))
 		buttonSlots.add_child(button)
-		SaveFilePath = "user://saves/%s"%SaveFilePath
-
-
 
 func carregar()->void:
-	print(SaveFilePath)
+	print("user://saves/%s"%SaveFilePath)
 	pass
 func salvar()-> void:
 	

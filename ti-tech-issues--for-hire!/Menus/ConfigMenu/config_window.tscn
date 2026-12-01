@@ -7,6 +7,7 @@
 [ext_resource type="Script" uid="uid://dcc8310d7khhl" path="res://Menus/ConfigMenu/config_window.gd" id="5_r10fs"]
 [ext_resource type="Theme" uid="uid://b4vv7ysa2ilx1" path="res://Menus/MainMenu/windows/scroll.tres" id="6_sqdfk"]
 [ext_resource type="PackedScene" uid="uid://dl6aq24f52gcu" path="res://Menus/MainMenu/windows/menuButton.tscn" id="7_ipgd8"]
+[ext_resource type="Texture2D" uid="uid://c6o185xhfbmx8" path="res://Images/old-program-windows-set-with-isolated-images-retro-computer-app-interface-with-colorful-icons-button/2211.i309.047.P.m012.c33.old program windows set.png" id="8_ipgd8"]
 
 [sub_resource type="Theme" id="Theme_86ap7"]
 default_font = ExtResource("1_h55eu")
@@ -30,6 +31,14 @@ expand_margin_bottom = 3.0
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_475nj"]
 bg_color = Color(0.9254902, 0.9137255, 0.84705883, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cjye3"]
+texture = ExtResource("8_ipgd8")
+texture_margin_left = 10.0
+texture_margin_top = 9.0
+texture_margin_right = 10.0
+texture_margin_bottom = 10.0
+region_rect = Rect2(3388, 966, 1539, 839)
 
 [node name="ConfigWindow" type="Window" unique_id=1217592147]
 oversampling_override = 1.0
@@ -73,7 +82,23 @@ size_flags_vertical = 3
 [node name="ButtonMargin" parent="PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/Secoes" unique_id=1832082529 instance=ExtResource("7_ipgd8")]
 layout_mode = 2
 
-[node name="Configs" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=1554083618]
+[node name="Opcoes" type="PanelContainer" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=806493016]
+clip_contents = true
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxTexture_cjye3")
+
+[node name="MarginContainer2" type="MarginContainer" parent="PanelContainer/MarginContainer/VBoxContainer/Opcoes" unique_id=892296586]
+layout_mode = 2
+theme_override_constants/margin_left = 3
+theme_override_constants/margin_top = 3
+theme_override_constants/margin_right = 3
+theme_override_constants/margin_bottom = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer/Opcoes/MarginContainer2" unique_id=257454589]
+layout_mode = 2
+
+[node name="Configs" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer/Opcoes/MarginContainer2/VBoxContainer" unique_id=1554083618]
 layout_mode = 2
 size_flags_vertical = 3
 alignment = 1

@@ -5,7 +5,7 @@ var obj_looking = null
 var mouse = Vector2()
 var last_obj_looking = null
 var IntOptPreload = preload("uid://co8futgwdr5dd")
-var objOptName = "IntOptionsRoot"
+var objOptName: NodePath = "IntOptionsRoot"
 var player: CharacterBody3D
 @export var grab_distance = 3
 var pegar_obj = false
@@ -103,13 +103,14 @@ func get_mouse_world_pos(mouse:Vector2):
 			if obj_looking.obj_vars.pickable or obj_looking.obj_vars.interactble:
 				show_interact_options()
 				last_obj_looking = obj_looking
+		
 
 func show_interact_options() -> void:
 	if GeralGameHndl.CurrentGameState == GeralGameHndl.GameState.Normal:
 		if !obj_looking.get_node(objOptName) and GeralGameHndl.CurrentGameState == GeralGameHndl.GameState.Normal or GeralGameHndl.CurrentGameState == GeralGameHndl.GameState.MainMenu:
 			var i: Node = IntOptPreload.instantiate()
 			obj_looking.add_child(i)
-			objOptName = i.name
+			objOptName = i.get_path()
 		elif player.currentState == player.States.Interagindo:
 			if obj_looking and obj_looking.get_node(objOptName):
 				obj_looking.get_node(objOptName).queue_free()

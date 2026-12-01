@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://dqy6xh37o7nlh"]
+
+[ext_resource type="Texture2D" uid="uid://c6o185xhfbmx8" path="res://Images/old-program-windows-set-with-isolated-images-retro-computer-app-interface-with-colorful-icons-button/2211.i309.047.P.m012.c33.old program windows set.png" id="1_ymgqo"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_wgirb"]
+texture = ExtResource("1_ymgqo")
+texture_margin_left = 10.0
+texture_margin_top = 9.0
+texture_margin_right = 10.0
+texture_margin_bottom = 10.0
+region_rect = Rect2(3388, 966, 1539, 839)
+
+[node name="Opcoes" type="PanelContainer" unique_id=1798251392]
+clip_contents = true
+theme_override_styles/panel = SubResource("StyleBoxTexture_wgirb")
+
+[node name="MarginContainer2" type="MarginContainer" parent="." unique_id=93603368]
+layout_mode = 2
+theme_override_constants/margin_left = 3
+theme_override_constants/margin_top = 3
+theme_override_constants/margin_right = 3
+theme_override_constants/margin_bottom = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer2" unique_id=1608924214]
+layout_mode = 2
