@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://co1qva1ug8cyo"]
+
+[ext_resource type="FontFile" uid="uid://dot0kx1q7xcgj" path="res://backup/Objetos/Software/OS-DOORS/CMD/VCR_OSD_MONO_1.001.ttf" id="1_fpt5f"]
+[ext_resource type="Texture2D" uid="uid://c6o185xhfbmx8" path="res://Images/old-program-windows-set-with-isolated-images-retro-computer-app-interface-with-colorful-icons-button/2211.i309.047.P.m012.c33.old program windows set.png" id="2_c1xq8"]
+[ext_resource type="Theme" uid="uid://b4vv7ysa2ilx1" path="res://Menus/MainMenu/windows/scroll.tres" id="3_wy8dg"]
+
+[sub_resource type="Theme" id="Theme_b2rj7"]
+default_font = ExtResource("1_fpt5f")
+default_font_size = 18
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_wgirb"]
+texture = ExtResource("2_c1xq8")
+texture_margin_left = 10.0
+texture_margin_top = 9.0
+texture_margin_right = 10.0
+texture_margin_bottom = 10.0
+region_rect = Rect2(3388, 966, 1539, 839)
+
+[node name="NomeDoSave" type="MarginContainer" unique_id=2026279142]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -95.5
+offset_top = -67.5
+offset_right = 95.5
+offset_bottom = 67.5
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_b2rj7")
+theme_override_constants/margin_left = 15
+theme_override_constants/margin_top = 15
+theme_override_constants/margin_right = 15
+theme_override_constants/margin_bottom = 15
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=1377154290]
+clip_contents = true
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_wgirb")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer" unique_id=1854949909]
+layout_mode = 2
+alignment = 1
+
+[node name="Label" type="Label" parent="PanelContainer/VBoxContainer" unique_id=2108447078]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Nome Do Save"
+horizontal_alignment = 1
+
+[node name="ModoDeJogo" type="MarginContainer" parent="PanelContainer/VBoxContainer" unique_id=769535160]
+layout_mode = 2
+size_flags_horizontal = 3
+theme = SubResource("Theme_b2rj7")
+theme_override_constants/margin_left = 4
+theme_override_constants/margin_top = 4
+theme_override_constants/margin_right = 4
+theme_override_constants/margin_bottom = 4
+
+[node name="LineEdit" type="LineEdit" parent="PanelContainer/VBoxContainer/ModoDeJogo" unique_id=1327423052]
+layout_mode = 2
+theme = ExtResource("3_wy8dg")
+theme_override_colors/font_color = Color(0, 0, 0, 1)

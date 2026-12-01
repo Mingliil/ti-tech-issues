@@ -4,9 +4,9 @@
 [ext_resource type="Script" uid="uid://c2gxb0hnqpfsv" path="res://Scripts/Interação/RES/ObjOptions.gd" id="2_dpu3h"]
 [ext_resource type="Shader" uid="uid://ifcce5o5hsh8" path="res://backup/Objetos/tvTela.gdshader" id="3_dpu3h"]
 [ext_resource type="Script" uid="uid://dxpbe58tjfdxq" path="res://backup/Objetos/TvChannelRes.gd" id="3_o6yb6"]
-[ext_resource type="VideoStream" uid="uid://i2uki6ev1r0a" path="res://backup/Videos/Kids are smoking the coronavirus - imbezo (720p, h264).ogv" id="4_dpu3h"]
-[ext_resource type="VideoStream" uid="uid://dej2bfmgt8lir" path="res://backup/Videos/AFONSO SANTOS - Cibersegurança e Privacidade.ogv" id="4_src87"]
-[ext_resource type="VideoStream" uid="uid://dcauhemx05yar" path="res://backup/Videos/《他怎么能这么逍遥法外！？METRO 亲自向你展示他在《Deadlock》里是如何“送人头”的！(FREE WITH ADS》 - Little Clippers (360p, h264).ogv" id="6_3v2v4"]
+[ext_resource type="VideoStream" uid="uid://i2uki6ev1r0a" path="res://backup/TestVideos/Kids are smoking the coronavirus - imbezo (720p, h264).ogv" id="4_dpu3h"]
+[ext_resource type="VideoStream" uid="uid://dej2bfmgt8lir" path="res://backup/TestVideos/AFONSO SANTOS - Cibersegurança e Privacidade.ogv" id="4_src87"]
+[ext_resource type="VideoStream" uid="uid://dcauhemx05yar" path="res://backup/TestVideos/《他怎么能这么逍遥法外！？METRO 亲自向你展示他在《Deadlock》里是如何“送人头”的！(FREE WITH ADS》 - Little Clippers (360p, h264).ogv" id="6_3v2v4"]
 [ext_resource type="PackedScene" uid="uid://cu4silnqcvsnr" path="res://backup/Objetos/Software/OS-DOORS/Cenas/OSDoorsRoot.tscn" id="8_616q3"]
 
 [sub_resource type="Resource" id="Resource_sd75g"]

@@ -7,6 +7,7 @@ class_name SaveDataResource
 @export var SaveTime: String
 @export var CurrentPlace: String
 @export var MoneyAmount: float = 0
+@export var Reputation: float = 0
 @export var Gamemode: String
 @export var InGameTime: String = "00:00:00"
 
@@ -17,3 +18,4 @@ class_name SaveDataResource
 @export var PlayerPos: Vector3
 @export var PlayerInv: InventoryData
 @export var PlayerSanity: float = 100.00
+@export var ConfigData: GameConfigurationData

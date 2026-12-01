@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://dl6aq24f52gcu"]
+
+[ext_resource type="FontFile" uid="uid://dot0kx1q7xcgj" path="res://backup/Objetos/Software/OS-DOORS/CMD/VCR_OSD_MONO_1.001.ttf" id="1_i5im0"]
+[ext_resource type="Texture2D" uid="uid://c6o185xhfbmx8" path="res://Images/old-program-windows-set-with-isolated-images-retro-computer-app-interface-with-colorful-icons-button/2211.i309.047.P.m012.c33.old program windows set.png" id="2_u6wpt"]
+
+[sub_resource type="Theme" id="Theme_86ap7"]
+default_font = ExtResource("1_i5im0")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vakal"]
+atlas = ExtResource("2_u6wpt")
+region = Rect2(4349, 2473, 457, 167)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_5848r"]
+texture = SubResource("AtlasTexture_vakal")
+texture_margin_left = 9.0
+texture_margin_top = 9.0
+texture_margin_right = 9.0
+texture_margin_bottom = 9.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tu0pq"]
+atlas = ExtResource("2_u6wpt")
+region = Rect2(3868, 2473, 457, 167)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_lg4pa"]
+texture = SubResource("AtlasTexture_tu0pq")
+texture_margin_left = 9.0
+texture_margin_top = 9.0
+texture_margin_right = 9.0
+texture_margin_bottom = 9.0
+
+[node name="ButtonMargin" type="MarginContainer" unique_id=1832082529]
+theme_override_constants/margin_left = 3
+theme_override_constants/margin_right = 3
+
+[node name="Int" type="Button" parent="." unique_id=404305678]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+theme = SubResource("Theme_86ap7")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0.22094122, 0.22094145, 0.22094199, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.22094122, 0.22094145, 0.22094199, 1)
+theme_override_styles/normal = SubResource("StyleBoxTexture_5848r")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_lg4pa")
+theme_override_styles/hover = SubResource("StyleBoxTexture_5848r")
+text = "data"

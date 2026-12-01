@@ -5,7 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://c0mon1pvvx03o" path="res://Images/closebutton.png" id="3_e072i"]
 [ext_resource type="Texture2D" uid="uid://cvc45t1eg47ou" path="res://Images/xp.png" id="4_6u7ko"]
 [ext_resource type="Script" uid="uid://g88o3gt6lqsl" path="res://Scripts/SaveAndLoad/saves_window.gd" id="5_0epi8"]
-[ext_resource type="Theme" uid="uid://b4vv7ysa2ilx1" path="res://MainMenu/windows/scroll.tres" id="6_ikkr1"]
+[ext_resource type="Theme" uid="uid://b4vv7ysa2ilx1" path="res://Menus/MainMenu/windows/scroll.tres" id="6_ikkr1"]
 
 [sub_resource type="Theme" id="Theme_86ap7"]
 default_font = ExtResource("1_0epi8")

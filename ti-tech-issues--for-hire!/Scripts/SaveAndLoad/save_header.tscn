@@ -3,8 +3,8 @@
 [ext_resource type="FontFile" uid="uid://dot0kx1q7xcgj" path="res://backup/Objetos/Software/OS-DOORS/CMD/VCR_OSD_MONO_1.001.ttf" id="1_dii2b"]
 [ext_resource type="Texture2D" uid="uid://c6o185xhfbmx8" path="res://Images/old-program-windows-set-with-isolated-images-retro-computer-app-interface-with-colorful-icons-button/2211.i309.047.P.m012.c33.old program windows set.png" id="1_qkxdk"]
 [ext_resource type="Script" uid="uid://cc3pl2wpj80r2" path="res://Scripts/SaveAndLoad/save_header.gd" id="2_qhk6k"]
-[ext_resource type="Script" uid="uid://ddgl20taj8dec" path="res://MainMenu/buttonData.gd" id="3_lj3b6"]
-[ext_resource type="Theme" uid="uid://b4vv7ysa2ilx1" path="res://MainMenu/windows/scroll.tres" id="3_qhk6k"]
+[ext_resource type="Script" uid="uid://ddgl20taj8dec" path="res://Menus/MainMenu/buttonData.gd" id="3_lj3b6"]
+[ext_resource type="Theme" uid="uid://b4vv7ysa2ilx1" path="res://Menus/MainMenu/windows/scroll.tres" id="3_qhk6k"]
 
 [sub_resource type="Theme" id="Theme_b2rj7"]
 default_font = ExtResource("1_dii2b")
