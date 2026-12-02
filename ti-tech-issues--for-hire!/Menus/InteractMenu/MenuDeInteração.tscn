@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://qrb0un5g28b1"]
 
-[ext_resource type="Script" uid="uid://srmxwufmaq07" path="res://GuiUi/menu_de_interação.gd" id="1_rw552"]
+[ext_resource type="Script" uid="uid://srmxwufmaq07" path="res://Menus/InteractMenu/menu_de_interação.gd" id="1_rw552"]
 
 [node name="InteractMenu" type="Control" unique_id=1200267161]
 layout_mode = 3
@@ -12,6 +12,7 @@ anchor_bottom = 0.5
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_rw552")
+ButtonsData = null
 
 [node name="MarginContainer" type="MarginContainer" parent="." unique_id=194725018]
 layout_mode = 1

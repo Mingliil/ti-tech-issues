@@ -1,6 +1,8 @@
 extends Control
 
 @export var parentNode: Node
+@export var ButtonsData: Array[InteractButtonData]
+@export var buttonPreload := preload("uid://k8hywxh8sc6t")
 enum States{Interagindo, Normal, NoMenu}
 var player
 func _ready() -> void:

@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bqrwwjyqjwyln"]
+
+[ext_resource type="Script" uid="uid://bkdmldkn5tbpy" path="res://to organize/Computer/scripts/pc_part.gd" id="1_tfes6"]
+[ext_resource type="Resource" uid="uid://fch7n0axkx4h" path="res://to organize/Computer/HardwareParts/RAM/RamSpecsDDR4.tres" id="2_fssp1"]
+
+[node name="Ram" type="RigidBody3D" unique_id=1858249250]
+collision_layer = 8
+collision_mask = 11
+script = ExtResource("1_tfes6")
+data = ExtResource("2_fssp1")
+intermittent_chance = 0.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=279383147]
+transform = Transform3D(0.54, 0, 0, 0, 0.54, 0, 0, 0, 0.54, 0, 0, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="CollisionShape3D" unique_id=118025477]

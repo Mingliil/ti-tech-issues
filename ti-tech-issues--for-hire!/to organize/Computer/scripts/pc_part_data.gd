@@ -24,8 +24,9 @@ enum PartType { MOTHERBOARD, CPU, COOLER, RAM, GPU, PSU, STORAGE }
 @export var watts: int = 0
 
 @export_group("Capacidades")
-## RAM e armazenamento: capacidade em GB.
+## RAM, VRAM e armazenamento: capacidade em GB.
 @export var capacity_gb: int = 0
+
 ## CPU: tem vídeo integrado?
 @export var has_integrated_graphics: bool = false
 ## Placa-mãe: tem saída de vídeo (HDMI/DisplayPort) para o vídeo integrado da CPU?

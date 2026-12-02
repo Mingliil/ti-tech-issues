@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bhsuvppyxdo50"]
+
+[ext_resource type="Script" uid="uid://bkdmldkn5tbpy" path="res://to organize/Computer/scripts/pc_part.gd" id="1_36cva"]
+[ext_resource type="Resource" uid="uid://d2seysjfq8xq" path="res://to organize/Computer/HardwareParts/PlacaMãe/placaMaeRes1.tres" id="2_is3vn"]
+
+[node name="PlacaMae" type="RigidBody3D" unique_id=1858249250]
+collision_layer = 8
+collision_mask = 11
+script = ExtResource("1_36cva")
+data = ExtResource("2_is3vn")
+intermittent_chance = 0.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=279383147]
+transform = Transform3D(0.54, 0, 0, 0, 0.54, 0, 0, 0, 0.54, 0, 0, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="CollisionShape3D" unique_id=118025477]

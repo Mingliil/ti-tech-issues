@@ -38,7 +38,7 @@ var video_gpu: bool = false
 var video_onboard: bool = false
 var screen: Screen = Screen.NONE
 var ram_gb: int = 0
-
+var vram_gb: int = 0
 ## O que o jogador percebe (sintomas).
 var symptoms: PackedStringArray = PackedStringArray()
 var beeps: String = ""
