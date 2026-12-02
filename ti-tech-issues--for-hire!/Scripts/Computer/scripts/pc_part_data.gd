@@ -9,14 +9,14 @@ enum PartType { MOTHERBOARD, CPU, COOLER, RAM, GPU, PSU, STORAGE }
 
 @export var part_name: String = "Peça"
 @export var part_type: PartType = PartType.CPU
-@export_enum("Zuringa","Kental","Mrigan","Vnoted","Queenston","AStorage","PointOn","SairCon","Minton","Micon") var part_brand: String
-@export_multiline var description: String = ""
+@export_enum("Outtel","OPhotia","RNG","Zuringa","Kental","Mrigan","Vnoted","Queenston","AStorage","PointOn","SairCon","Minton","Micon") var part_brand: String
 @export var icon: Texture2D
 
 @export_group("Compatibilidade")
 ## CPU e placa-mãe: soquete (ex.: "AM4", "LGA1700").
 ## Cooler: lista separada por vírgula ("AM4,LGA1700"); vazio = serve em qualquer soquete.
-@export var socket: String = ""
+@export_enum("PIN7290","PIN2400","PIN9200","RG3","RG4", "RG5") var socket: String = ""
+
 ## RAM e placa-mãe: tipo da memória (ex.: "DDR4").
 @export var memory_type: String = ""
 

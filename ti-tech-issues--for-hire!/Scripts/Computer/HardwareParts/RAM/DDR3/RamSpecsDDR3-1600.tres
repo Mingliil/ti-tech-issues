@@ -6,7 +6,7 @@
 script = ExtResource("1_s0m7w")
 part_name = "RAMDDR3"
 part_type = 3
-description = "RAM DDR4"
+description = "RAM DDR3"
 memory_type = "DDR3"
 transfer_rate = 1600
 has_os = false

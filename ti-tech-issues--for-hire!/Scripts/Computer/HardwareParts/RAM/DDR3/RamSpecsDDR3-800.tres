@@ -4,10 +4,10 @@
 
 [resource]
 script = ExtResource("1_gg00r")
-part_name = "RAMDDR4"
+part_name = "RAMDDR3"
 part_type = 3
-description = "RAM DDR5"
-memory_type = "DDR4"
-transfer_rate = 2933
+description = "RAM DDR3"
+memory_type = "DDR3"
+transfer_rate = 800
 has_os = false
 metadata/_custom_type_script = "uid://b8erehsmp0olu"
