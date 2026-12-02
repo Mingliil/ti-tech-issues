@@ -19,3 +19,4 @@ class_name SaveDataResource
 @export var PlayerInv: InventoryData
 @export var PlayerSanity: float = 100.00
 @export var ConfigData: GameConfigurationData
+@export var current_scene_path: String

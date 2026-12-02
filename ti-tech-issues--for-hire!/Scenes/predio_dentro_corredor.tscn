@@ -165,4 +165,3 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.02960205, -1.8192265, -0.3
 shape = SubResource("BoxShape3D_bhunq")
 
 [node name="Controle" parent="." unique_id=603549041 instance=ExtResource("7_3virq")]
-script = null

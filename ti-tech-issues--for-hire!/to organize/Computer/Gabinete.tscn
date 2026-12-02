@@ -1,7 +1,7 @@
 [gd_scene format=4 uid="uid://b5olu2iyulkmb"]
 
-[ext_resource type="Script" uid="uid://o72fbivrhxvp" path="res://backup/Objetos/Computer/gabinete.gd" id="1_8760m"]
-[ext_resource type="Script" uid="uid://dl2e7fwfivbe4" path="res://backup/Objetos/Computer/recursos/PCcomps.gd" id="2_36pwb"]
+[ext_resource type="Script" uid="uid://o72fbivrhxvp" path="res://to organize/Computer/gabinete.gd" id="1_8760m"]
+[ext_resource type="Script" uid="uid://dl2e7fwfivbe4" path="res://to organize/Computer/recursos/PCcomps.gd" id="2_36pwb"]
 [ext_resource type="Script" uid="uid://c2gxb0hnqpfsv" path="res://Scripts/Interação/RES/ObjOptions.gd" id="3_hyys1"]
 
 [sub_resource type="Resource" id="Resource_36pwb"]

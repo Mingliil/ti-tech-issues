@@ -13,6 +13,7 @@ var backGroundNode: Node3D = null
 func _ready() -> void:
 	loadBG()
 	loadButtons()
+	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 
 func loadBG()->void:
 	var scene = Backgrounds[randi_range(-1,Backgrounds.size()-1)].instantiate()

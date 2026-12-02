@@ -36,6 +36,8 @@ func LoadSave(SaveFilePath: String) ->void:
 	else:
 		save = ResourceLoader.load(SaveFilePath).duplicate(true)
 	GeralGameHndl.currentSaveData = save
+	SceneLoader.load_scene(GeralGameHndl.currentSaveData.current_scene_path, GeralGameHndl.currentSaveData.PlayerPos)
+	
 
 
 func deleteSave(SaveFilePath: String)-> void:

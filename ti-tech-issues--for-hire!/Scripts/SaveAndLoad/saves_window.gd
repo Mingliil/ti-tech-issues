@@ -3,6 +3,11 @@ extends Window
 var SaveHeaderPreload: PackedScene = preload("uid://bpaqr8duxwdmt")
 @onready var Saves: HBoxContainer = $PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/SavesSpot
 func _ready() -> void:
+	redrawSaves()
+
+func redrawSaves()->void:
+	for i in Saves.get_child_count():
+		Saves.get_child(i).queue_free()
 	var saves = SaveNLoadHndlr.readSaves()
 	if saves.size() == 0:
 		var label: Label = Label.new()
@@ -21,9 +26,8 @@ func _ready() -> void:
 			var desc: RichTextLabel = saveHeader.get_node("PanelContainer/MarginContainer2/VBoxContainer/RichTextLabel")
 			desc.text = "Tempo de Jogo: %s\n" %savefile.SaveTime + "Lugar Atual: %s\n" %savefile.CurrentPlace + "Dinheiro: %s\n" %savefile.MoneyAmount + "Horário: %s\n" %savefile.InGameTime
 			saveHeader.SaveFilePath = saves[i]
+			saveHeader.WindowRoot = self
 			Saves.add_child(saveHeader)
-			pass
-
 
 func _on_close_requested() -> void:
 	queue_free()
