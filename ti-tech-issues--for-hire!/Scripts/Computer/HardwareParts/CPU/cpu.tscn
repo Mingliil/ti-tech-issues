@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://ou4bung0pnqs"]
+
+[ext_resource type="Script" uid="uid://bkdmldkn5tbpy" path="res://Scripts/Computer/scripts/pc_part.gd" id="1_kbl6y"]
+[ext_resource type="Resource" uid="uid://bpw5k0gxlcije" path="res://Scripts/Computer/HardwareParts/CPU/CPURes.tres" id="2_27w1t"]
+
+[node name="cpu" type="RigidBody3D" unique_id=1858249250]
+collision_layer = 8
+collision_mask = 11
+script = ExtResource("1_kbl6y")
+data = ExtResource("2_27w1t")
+intermittent_chance = 0.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=279383147]
+transform = Transform3D(0.54, 0, 0, 0, 0.54, 0, 0, 0, 0.54, 0, 0, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="CollisionShape3D" unique_id=118025477]

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="PCPartData" format=3 uid="uid://bkfrirnhgogs7"]
+
+[ext_resource type="Script" uid="uid://b8erehsmp0olu" path="res://Scripts/Computer/scripts/pc_part_data.gd" id="1_s0m7w"]
+
+[resource]
+script = ExtResource("1_s0m7w")
+part_name = "RAMDDR3"
+part_type = 3
+description = "RAM DDR4"
+memory_type = "DDR3"
+transfer_rate = 1600
+has_os = false
+metadata/_custom_type_script = "uid://b8erehsmp0olu"

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="PCPartData" format=3 uid="uid://dck8wqlktdhfj"]
+
+[ext_resource type="Script" uid="uid://b8erehsmp0olu" path="res://Scripts/Computer/scripts/pc_part_data.gd" id="1_v78us"]
+
+[resource]
+script = ExtResource("1_v78us")
+part_name = "RAMDDR5"
+part_type = 3
+description = "RAM DDR5"
+memory_type = "DDR5"
+has_os = false
+metadata/_custom_type_script = "uid://b8erehsmp0olu"

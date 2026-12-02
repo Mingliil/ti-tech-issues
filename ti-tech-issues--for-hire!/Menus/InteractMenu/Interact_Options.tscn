@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://co8futgwdr5dd"]
+
+[ext_resource type="PackedScene" uid="uid://qrb0un5g28b1" path="res://Menus/InteractMenu/MenuDeInteração.tscn" id="2_e0bst"]
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_hrelr"]
+viewport_path = NodePath("Sprite3D/SubViewport")
+
+[node name="IntOptionsRoot" type="Node3D" unique_id=195719528]
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=1056249116]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
+offset = Vector2(75, 0)
+billboard = 1
+no_depth_test = true
+texture_filter = 2
+texture = SubResource("ViewportTexture_hrelr")
+
+[node name="SubViewport" type="SubViewport" parent="Sprite3D" unique_id=708242237]
+transparent_bg = true
+size = Vector2i(439, 198)
+
+[node name="InteractMenu" parent="Sprite3D/SubViewport" unique_id=1200267161 instance=ExtResource("2_e0bst")]

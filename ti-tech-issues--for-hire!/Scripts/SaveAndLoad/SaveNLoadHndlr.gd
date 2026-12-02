@@ -32,7 +32,9 @@ func LoadSave(SaveFilePath: String) ->void:
 			if modifiedTime < FileAccess.get_modified_time("user://saves/%s" %allSaves[i]):
 				modifiedTime = FileAccess.get_modified_time("user://saves/%s" %allSaves[i])
 				LatestSave = "user://saves/%s"%allSaves[i]
+		
 		SaveFilePath = LatestSave
+		save = ResourceLoader.load(SaveFilePath).duplicate(true)
 	else:
 		save = ResourceLoader.load(SaveFilePath).duplicate(true)
 	GeralGameHndl.currentSaveData = save

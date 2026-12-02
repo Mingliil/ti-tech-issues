@@ -1,6 +1,24 @@
 [gd_scene format=3 uid="uid://qrb0un5g28b1"]
 
+[ext_resource type="Theme" uid="uid://b4vv7ysa2ilx1" path="res://Menus/MainMenu/windows/scroll.tres" id="1_d1l8o"]
 [ext_resource type="Script" uid="uid://srmxwufmaq07" path="res://Menus/InteractMenu/menu_de_interação.gd" id="1_rw552"]
+[ext_resource type="Script" uid="uid://dhldmtglc1mr6" path="res://Menus/InteractMenu/InteractButtonData.gd" id="3_c0m7q"]
+[ext_resource type="Texture2D" uid="uid://4v7m1phkij2m" path="res://Images/Lado.png" id="3_m3v0c"]
+
+[sub_resource type="Resource" id="Resource_g7kwj"]
+script = ExtResource("3_c0m7q")
+ButtonText = "E - Interagir"
+metadata/_custom_type_script = "uid://dhldmtglc1mr6"
+
+[sub_resource type="Resource" id="Resource_3axrw"]
+script = ExtResource("3_c0m7q")
+ButtonText = "R - Segurar"
+metadata/_custom_type_script = "uid://dhldmtglc1mr6"
+
+[sub_resource type="Resource" id="Resource_y8ko8"]
+script = ExtResource("3_c0m7q")
+ButtonText = "segurar R - Pegar"
+metadata/_custom_type_script = "uid://dhldmtglc1mr6"
 
 [node name="InteractMenu" type="Control" unique_id=1200267161]
 layout_mode = 3
@@ -11,8 +29,9 @@ anchor_right = 0.5
 anchor_bottom = 0.5
 grow_horizontal = 2
 grow_vertical = 2
+theme = ExtResource("1_d1l8o")
 script = ExtResource("1_rw552")
-ButtonsData = null
+ButtonsData = Array[ExtResource("3_c0m7q")]([SubResource("Resource_g7kwj"), SubResource("Resource_3axrw"), SubResource("Resource_y8ko8")])
 
 [node name="MarginContainer" type="MarginContainer" parent="." unique_id=194725018]
 layout_mode = 1
@@ -32,19 +51,79 @@ theme_override_constants/margin_top = 5
 theme_override_constants/margin_right = 5
 theme_override_constants/margin_bottom = 5
 
-[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=718352490]
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=1712699763]
 layout_mode = 2
-alignment = 1
 
-[node name="Ligar_Desligar" type="Button" parent="MarginContainer/VBoxContainer" unique_id=1140321515]
+[node name="ReferenceRect" type="ReferenceRect" parent="MarginContainer/HBoxContainer" unique_id=490546872]
+custom_minimum_size = Vector2(200, 200)
 layout_mode = 2
-text = "Ligar/Desligar PC"
 
-[node name="Inspecionar" type="Button" parent="MarginContainer/VBoxContainer" unique_id=1876890770]
-layout_mode = 2
-text = "Inspecionar"
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/HBoxContainer/ReferenceRect" unique_id=1614070286]
+layout_mode = 1
+offset_left = -25.0
+offset_top = -25.0
+offset_right = 75.00003
+offset_bottom = 75.0
+scale = Vector2(0.475, 0.475)
+pivot_offset = Vector2(50, 50)
+texture = ExtResource("3_m3v0c")
+expand_mode = 2
+stretch_mode = 2
+flip_h = true
 
-[node name="tela" type="Button" parent="MarginContainer/VBoxContainer" unique_id=814218118]
+[node name="TextureRect2" type="TextureRect" parent="MarginContainer/HBoxContainer/ReferenceRect" unique_id=888435396]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -75.0
+offset_top = -25.0
+offset_right = 25.000061
+offset_bottom = 75.0
+grow_horizontal = 0
+scale = Vector2(0.475, 0.475)
+pivot_offset = Vector2(50, 50)
+texture = ExtResource("3_m3v0c")
+expand_mode = 2
+stretch_mode = 2
+
+[node name="TextureRect3" type="TextureRect" parent="MarginContainer/HBoxContainer/ReferenceRect" unique_id=1100911769]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = -25.0
+offset_top = -75.0
+offset_right = 75.285
+offset_bottom = 25.0
+grow_vertical = 0
+scale = Vector2(0.475, 0.475)
+pivot_offset = Vector2(50, 50)
+texture = ExtResource("3_m3v0c")
+expand_mode = 2
+stretch_mode = 2
+flip_h = true
+flip_v = true
+
+[node name="TextureRect4" type="TextureRect" parent="MarginContainer/HBoxContainer/ReferenceRect" unique_id=1608004299]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -75.0
+offset_top = -75.0
+offset_right = 25.285004
+offset_bottom = 25.0
+grow_horizontal = 0
+grow_vertical = 0
+scale = Vector2(0.475, 0.475)
+pivot_offset = Vector2(50, 50)
+texture = ExtResource("3_m3v0c")
+expand_mode = 2
+stretch_mode = 2
+flip_v = true
+
+[node name="ButtonSlots" type="VBoxContainer" parent="MarginContainer/HBoxContainer" unique_id=821195495]
 layout_mode = 2
-text = "ver monitor
-"

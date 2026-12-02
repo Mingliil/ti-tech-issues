@@ -127,6 +127,10 @@ func show_interact_options(target: Node) -> void:
 	# Estava em outro objeto: remove antes de criar o novo
 	hide_interact_options()
 	options_node = IntOptPreload.instantiate()
+	var interactGUI = options_node.get_node("Sprite3D/SubViewport/InteractMenu")
+	if target.obj_vars:
+		interactGUI.drawButtons(target.obj_vars)
+	
 	target.add_child(options_node)
 
 

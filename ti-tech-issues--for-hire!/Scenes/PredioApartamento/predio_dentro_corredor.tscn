@@ -7,9 +7,9 @@
 [ext_resource type="PackedScene" uid="uid://dylyqmowv44jk" path="res://backup/Objetos/corda.tscn" id="5_0qxef"]
 [ext_resource type="PackedScene" uid="uid://cwax6lsj3jffr" path="res://backup/Objetos/lampada.tscn" id="6_hr2cd"]
 [ext_resource type="PackedScene" uid="uid://bu2dj6lpgmw3i" path="res://backup/Objetos/controle.tscn" id="7_3virq"]
-[ext_resource type="PackedScene" uid="uid://b5olu2iyulkmb" path="res://to organize/Computer/Gabinete.tscn" id="8_j3n11"]
-[ext_resource type="PackedScene" uid="uid://byu8hgfqji84a" path="res://to organize/Computer/HardwareParts/Fontes/Fonte.res" id="9_0qxef"]
-[ext_resource type="PackedScene" uid="uid://c1s22rt4g0nn3" path="res://to organize/Computer/HardwareParts/Monitores/monitor.res" id="10_0qxef"]
+[ext_resource type="PackedScene" uid="uid://b5olu2iyulkmb" path="res://Scripts/Computer/Gabinete.tscn" id="8_j3n11"]
+[ext_resource type="PackedScene" uid="uid://byu8hgfqji84a" path="res://Scripts/Computer/HardwareParts/Fontes/Fonte.res" id="9_0qxef"]
+[ext_resource type="PackedScene" uid="uid://c1s22rt4g0nn3" path="res://Scripts/Computer/HardwareParts/Monitores/monitor.res" id="10_0qxef"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ac2yv"]
 albedo_texture = ExtResource("1_hgupb")

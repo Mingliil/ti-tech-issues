@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="PCPartData" format=3 uid="uid://bpw5k0gxlcije"]
+
+[ext_resource type="Script" uid="uid://b8erehsmp0olu" path="res://Scripts/Computer/scripts/pc_part_data.gd" id="1_nce8v"]
+
+[resource]
+script = ExtResource("1_nce8v")
+part_name = "CPU-COMUN"
+description = "cpualeatoria"
+has_integrated_graphics = true
+has_os = false
+metadata/_custom_type_script = "uid://b8erehsmp0olu"
