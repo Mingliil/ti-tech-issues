@@ -55,7 +55,7 @@ size = Vector3(2.1152616, 2.0191696, 2)
 size = Vector3(0.39501953, 0.36611938, 0.5739746)
 
 [node name="Gabinete" type="RigidBody3D" unique_id=693493016]
-collision_layer = 6
+collision_layer = 4
 collision_mask = 7
 script = ExtResource("1_8760m")
 Pc_Comp = SubResource("Resource_36pwb")

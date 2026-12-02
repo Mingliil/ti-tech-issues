@@ -1,5 +1,5 @@
 class_name PCCase
-extends Node3D
+extends RigidBody3D
 ## O computador. Reúne os encaixes (PCSlot), guarda o estado (tomada, painel lateral,
 ## cabo de vídeo, energia), aplica as regras de montagem e roda a simulação de boot.
 ##
