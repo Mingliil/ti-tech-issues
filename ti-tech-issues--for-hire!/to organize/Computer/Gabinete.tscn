@@ -1,17 +1,12 @@
 [gd_scene format=4 uid="uid://b5olu2iyulkmb"]
 
-[ext_resource type="Script" uid="uid://o72fbivrhxvp" path="res://to organize/Computer/gabinete.gd" id="1_8760m"]
-[ext_resource type="Script" uid="uid://dl2e7fwfivbe4" path="res://to organize/Computer/recursos/PCcomps.gd" id="2_36pwb"]
+[ext_resource type="Script" uid="uid://c4rtmg18cqfw3" path="res://to organize/pc_case.gd" id="1_k4t46"]
+[ext_resource type="Script" uid="uid://5gktqsmugygv" path="res://to organize/pc_slot.gd" id="2_oum2i"]
 [ext_resource type="Script" uid="uid://c2gxb0hnqpfsv" path="res://Scripts/Interação/RES/ObjOptions.gd" id="3_hyys1"]
+[ext_resource type="Script" uid="uid://cixuvc7xv4r1d" path="res://to organize/pc_control.gd" id="4_ksbr4"]
 
-[sub_resource type="Resource" id="Resource_36pwb"]
-script = ExtResource("2_36pwb")
-metadata/_custom_type_script = "uid://dl2e7fwfivbe4"
-
-[sub_resource type="Resource" id="Resource_hyys1"]
+[sub_resource type="Resource" id="Resource_w26xh"]
 script = ExtResource("3_hyys1")
-interactble = true
-FunctionName = "OpenInteractMenu"
 metadata/_custom_type_script = "uid://c2gxb0hnqpfsv"
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_53pab"]
@@ -54,12 +49,35 @@ size = Vector3(2.1152616, 2.0191696, 2)
 [sub_resource type="BoxShape3D" id="BoxShape3D_86ap7"]
 size = Vector3(0.39501953, 0.36611938, 0.5739746)
 
-[node name="Gabinete" type="RigidBody3D" unique_id=693493016]
+[sub_resource type="Resource" id="Resource_ksbr4"]
+script = ExtResource("3_hyys1")
+interactble = true
+FunctionName = "interact"
+metadata/_custom_type_script = "uid://c2gxb0hnqpfsv"
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_riqys"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sn0t7"]
+albedo_color = Color(0.11858138, 0.11858138, 0.11858138, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_bhunq"]
+material = SubResource("StandardMaterial3D_sn0t7")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bhunq"]
+size = Vector3(0.9091797, 1.1168213, 0.001)
+
+[sub_resource type="BoxMesh" id="BoxMesh_riqys"]
+size = Vector3(1.0209961, 1.2363281, 1)
+
+[node name="Gabinete" type="RigidBody3D" unique_id=693493016 node_paths=PackedStringArray("side_panel")]
 collision_layer = 4
 collision_mask = 7
-script = ExtResource("1_8760m")
-Pc_Comp = SubResource("Resource_36pwb")
-obj_vars = SubResource("Resource_hyys1")
+mass = 10.0
+script = ExtResource("1_k4t46")
+obj_vars = SubResource("Resource_w26xh")
+plugged_in = true
+panel_open = false
+side_panel = NodePath("painel")
 
 [node name="Cube" type="MeshInstance3D" parent="." unique_id=27066992]
 transform = Transform3D(0.5, 0, 0, 0, 0.557, 0, 0, 0, 0.286, 0, 0, 0)
@@ -70,7 +88,11 @@ transform = Transform3D(0.5, 0, 0, 0, 0.557, 0, 0, 0, 0.286, 0.028815389, -0.004
 shape = SubResource("BoxShape3D_hyys1")
 
 [node name="ConexaoFonte" type="Area3D" parent="." unique_id=603715955]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.29706025, -0.34456488, -0.10481286)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.29706025, -0.34456488, -0.10597196)
+collision_layer = 8
+collision_mask = 9
+script = ExtResource("2_oum2i")
+accepted_type = 5
 
 [node name="ColisãoFonte" type="CollisionShape3D" parent="ConexaoFonte" unique_id=147561590]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.11035156)
@@ -86,5 +108,31 @@ angular_limit_x/enabled = false
 angular_limit_y/enabled = false
 angular_limit_z/enabled = false
 
-[connection signal="TurnOnOff" from="." to="." method="_TurnOnOrOff"]
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1971547721 node_paths=PackedStringArray("pc")]
+collision_layer = 8
+collision_mask = 11
+script = ExtResource("4_ksbr4")
+pc = NodePath("..")
+obj_vars = SubResource("Resource_ksbr4")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1886105640]
+transform = Transform3D(0.10947609, 0, 0, 0, 0.09567164, 0, 0, 0, 0.4338704, 0.43999332, 0.55623007, 0)
+shape = SubResource("BoxShape3D_riqys")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D" unique_id=1161065313]
+mesh = SubResource("BoxMesh_bhunq")
+
+[node name="painel" type="StaticBody3D" parent="." unique_id=1192428057]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.23894253)
+collision_layer = 8
+collision_mask = 11
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="painel" unique_id=1148937849]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.021528795, -0.045410156, -0.089538574, 0.4995)
+shape = SubResource("BoxShape3D_bhunq")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="painel/CollisionShape3D" unique_id=1237301996]
+transform = Transform3D(0.906227, 0, 0, 0, 0.906227, 0, 0, 0, 0.90622693, 0.009513613, 0.0329234, 0.5304661)
+mesh = SubResource("BoxMesh_riqys")
+
 [connection signal="body_entered" from="ConexaoFonte" to="." method="_on_conexao_fonte_entered"]

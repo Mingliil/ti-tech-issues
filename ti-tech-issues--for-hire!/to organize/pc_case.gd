@@ -7,7 +7,7 @@ extends RigidBody3D
 ##   boot_finished(report)  -> report.is_ok() / report.result / report.culprit
 ##   part_changed           -> algo foi instalado ou removido
 ##   power_changed(is_on)   -> ligou / desligou
-
+@export var obj_vars: ObjectVariables
 signal message(text: String)
 signal part_changed
 signal setup_changed

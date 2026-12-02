@@ -21,7 +21,7 @@ enum Action {
 @export var pc: PCCase
 
 ## Lido pelo InteractHdlr.gd
-var obj_vars := PCInteractVars.new()
+@export var obj_vars : ObjectVariables
 
 
 func _ready() -> void:
