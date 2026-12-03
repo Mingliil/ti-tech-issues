@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://ba70u1vf6i70f"]
+
+[ext_resource type="Script" uid="uid://bkdmldkn5tbpy" path="res://Scripts/Computer/scripts/pc_part.gd" id="1_130no"]
+[ext_resource type="Resource" uid="uid://tqs28v8p68ev" path="res://Scripts/Computer/HardwareParts/Armazenamento/SSDRes512GB.tres" id="2_to3cf"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2lge0"]
+size = Vector3(0.6697998, 0.03375244, 0.6591797)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bl1fm"]
+albedo_color = Color(0.04726897, 0.6903769, 3.85046e-07, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_pn85t"]
+material = SubResource("StandardMaterial3D_bl1fm")
+size = Vector3(0.6697998, 0.03375244, 0.6591797)
+
+[node name="Storage" type="RigidBody3D" unique_id=1656644135]
+collision_layer = 8
+collision_mask = 9
+script = ExtResource("1_130no")
+data = ExtResource("2_to3cf")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=240273003]
+transform = Transform3D(0.485, 0, 0, 0, 1.575, 0, 0, 0, 0.545, -0.1651001, 0.48312378, 0.17041016)
+shape = SubResource("BoxShape3D_2lge0")
+
+[node name="Cube" type="MeshInstance3D" parent="CollisionShape3D" unique_id=1351125411]
+mesh = SubResource("BoxMesh_pn85t")

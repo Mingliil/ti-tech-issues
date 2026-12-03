@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://b6ukl751onexm"]
+
+[ext_resource type="Theme" uid="uid://b4vv7ysa2ilx1" path="res://Menus/MainMenu/windows/scroll.tres" id="1_pyjpv"]
+[ext_resource type="Script" uid="uid://bfto2rjmlgvju" path="res://Scripts/Computer/OS/pc_os_window.gd" id="2_vjv51"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hm5a8"]
+bg_color = Color(0.9254902, 0.9137255, 0.84705883, 1)
+
+[node name="PanelContainer" type="PanelContainer" unique_id=346381570]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme = ExtResource("1_pyjpv")
+theme_override_styles/panel = SubResource("StyleBoxFlat_hm5a8")
+script = ExtResource("2_vjv51")

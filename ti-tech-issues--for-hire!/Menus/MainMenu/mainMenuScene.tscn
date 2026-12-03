@@ -57,6 +57,43 @@ reflected_light_source = 1
 volumetric_fog_enabled = true
 volumetric_fog_albedo = Color(0, 0, 0, 1)
 
+[sub_resource type="Animation" id="Animation_dgojt"]
+resource_name = "FADE"
+length = 2.0333333
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.033333335, 0.96666664, 2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 1), Color(0, 0, 0, 0.5644068), Color(0, 0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_j503k"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0, 0, 0, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_vykvj"]
+_data = {
+&"FADE": SubResource("Animation_dgojt"),
+&"RESET": SubResource("Animation_j503k")
+}
+
 [node name="MainMenuHandler" type="Node3D" unique_id=1562527563]
 transform = Transform3D(1.485, 0, 0, 0, 1.485, 0, 0, 0, 1.485, 0, 0, 0)
 script = ExtResource("1_wwny6")
@@ -106,3 +143,17 @@ offset_bottom = 40.0
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1785094732]
 environment = SubResource("Environment_riqys")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1930550003]
+modulate = Color(0, 0, 0, 1)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="ColorRect" unique_id=1744616454]
+libraries/ = SubResource("AnimationLibrary_vykvj")
+autoplay = &"FADE"

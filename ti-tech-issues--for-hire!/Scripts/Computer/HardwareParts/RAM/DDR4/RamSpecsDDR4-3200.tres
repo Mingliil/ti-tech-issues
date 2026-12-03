@@ -6,8 +6,8 @@
 script = ExtResource("1_xe56e")
 part_name = "RAMDDR4"
 part_type = 3
-description = "RAM DDR4"
-memory_type = "DDR4"
+memory_type = "DDR5"
+capacity_gb = 8
 transfer_rate = 3200
 has_os = false
 metadata/_custom_type_script = "uid://b8erehsmp0olu"

@@ -10,6 +10,10 @@
 [ext_resource type="PackedScene" uid="uid://b5olu2iyulkmb" path="res://Scripts/Computer/Gabinete.tscn" id="8_j3n11"]
 [ext_resource type="PackedScene" uid="uid://byu8hgfqji84a" path="res://Scripts/Computer/HardwareParts/Fontes/Fonte.res" id="9_0qxef"]
 [ext_resource type="PackedScene" uid="uid://c1s22rt4g0nn3" path="res://Scripts/Computer/HardwareParts/Monitores/monitor.res" id="10_0qxef"]
+[ext_resource type="PackedScene" uid="uid://de87etmcq31et" path="res://Scripts/Computer/HardwareParts/RAM/ramtest.tscn" id="11_kxe0y"]
+[ext_resource type="PackedScene" uid="uid://ba70u1vf6i70f" path="res://Scripts/Computer/HardwareParts/Armazenamento/storage.tscn" id="12_t2ush"]
+[ext_resource type="PackedScene" uid="uid://0byr7kl2lm0x" path="res://Scripts/Computer/HardwareParts/PlacaMãe/mb.tscn" id="13_cqgjj"]
+[ext_resource type="PackedScene" uid="uid://8wry1djipd4j" path="res://Scripts/Computer/HardwareParts/CPU/cputest.tscn" id="14_7j6ej"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ac2yv"]
 albedo_texture = ExtResource("1_hgupb")
@@ -57,7 +61,7 @@ ambient_light_color = Color(1, 1, 1, 1)
 ambient_light_energy = 0.0
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_bhunq"]
-size = Vector3(8.001343, 0.2368164, 5.411743)
+size = Vector3(2027.6019, 1.1862793, 5.411743)
 
 [node name="PredioDentroCorredor" type="Node3D" unique_id=1619617326]
 
@@ -164,7 +168,7 @@ interruptor = NodePath("../Interruptor")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.368961, 0, 0)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1753208610]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.02960205, -1.8192265, -0.3126831)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 968.95984, -2.41554, -0.3126831)
 shape = SubResource("BoxShape3D_bhunq")
 
 [node name="Controle" parent="." unique_id=603549041 instance=ExtResource("7_3virq")]
@@ -176,3 +180,15 @@ transform = Transform3D(0.9098768, 0, -0.41487855, 0, 1, 0, 0.41487855, 0, 0.909
 
 [node name="Monitor" parent="." unique_id=1930437784 instance=ExtResource("10_0qxef")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.6057, 0.01716429, 0)
+
+[node name="RigidBody3D2" parent="." unique_id=1656644135 instance=ExtResource("11_kxe0y")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6498069, 0.7688206, 0)
+
+[node name="Storage" parent="." unique_id=885627494 instance=ExtResource("12_t2ush")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5264465, 0, 0)
+
+[node name="MB" parent="." unique_id=1829779597 instance=ExtResource("13_cqgjj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.6987615, 0, 0)
+
+[node name="cpu" parent="." unique_id=2126374388 instance=ExtResource("14_7j6ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.40591353, 0, 0)

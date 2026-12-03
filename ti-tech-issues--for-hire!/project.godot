@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Ti Tech Issues: For Hire!"
-run/main_scene="uid://blfcxi8ht4voj"
+run/main_scene="uid://do1v1pp8ool6x"
 config/features=PackedStringArray("4.7", "Forward Plus")
 
 [autoload]

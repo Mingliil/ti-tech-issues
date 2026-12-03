@@ -1,0 +1,344 @@
+[gd_scene format=4 uid="uid://7mesiop7tai4"]
+
+[ext_resource type="Script" uid="uid://bmo6vvo4owydb" path="res://Menus/MainMenu/livro.gd" id="1_08k3j"]
+[ext_resource type="Script" uid="uid://c2gxb0hnqpfsv" path="res://Scripts/Interação/RES/ObjOptions.gd" id="2_42o4o"]
+[ext_resource type="Texture2D" uid="uid://4r32cxamn1hr" path="res://Menus/MainMenu/mainMenuBG1_englishfordummies.png" id="3_3ejbu"]
+
+[sub_resource type="Resource" id="Resource_2r0jt"]
+script = ExtResource("2_42o4o")
+grabbable = true
+metadata/_custom_type_script = "uid://c2gxb0hnqpfsv"
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_m850q"]
+resource_name = "Book cover design"
+cull_mode = 2
+albedo_texture = ExtResource("3_3ejbu")
+metallic_texture_channel = 2
+roughness_texture_channel = 1
+uv1_scale = Vector3(-1, 1.1, 1)
+uv1_offset = Vector3(1.9999999, -0.100000024, 0)
+metadata/extras = {
+"asset_data": {
+"access": "free",
+"accessLabel": "Free",
+"addonVersion": "3.21.0",
+"assetBaseId": "3acfd55d-6ea3-430f-a6fa-2bc5b474b2cf",
+"assetType": "material",
+"author": {
+"aboutMe": "I am a 3d modeler. I sell my 3d product in various platform. I am a freelancer as well. I am a creative visualizer.",
+"aboutMeUrl": "https://www.cgtrader.com/profile/models",
+"avatar128": "/avatar-redirect/e3dc0585-0498-4cce-9962-f1fd7a41421e/128/",
+"firstName": "Md. Monjur",
+"fullName": "Md. Monjur Rahman",
+"gravatarHash": "347dcb8885a778570a79793538593081",
+"id": "672413",
+"lastName": "Rahman",
+"socialNetworks": [{
+"socialNetwork": {
+"icon": "<i class=\"fab fa-artstation\" title=\"ArtStation\"></i><span class=\"sr-only\">ArtStation</span>",
+"name": "ArtStation",
+"order": 5.0
+},
+"url": "https://www.artstation.com/alternativeway4"
+}, {
+"socialNetwork": {
+"icon": "<i class=\"fab fa-facebook\" title=\"Facebook\"></i><span class=\"sr-only\">Facebook</span>",
+"name": "Facebook",
+"order": 2.0
+},
+"url": "https://www.facebook.com/m.rahman.khan.159255/"
+}]
+},
+"available_resolutions": [512.0, 1024.0, 2048.0],
+"basePrice": "",
+"canDownload": true,
+"canDownloadError": true,
+"category": "paper",
+"created": "2026-09-01T09:26:39.943703+02:00",
+"description": "Book cover design featuring navy blue ocean wave and a small sailing ship.",
+"dictParameters": {
+"addons": true,
+"animated": false,
+"engine": "cycles",
+"joinBlenderkitDiscounts": true,
+"materialStyle": "realistic",
+"megapixels": 16.0,
+"nodeCount": 14.0,
+"pbrType": "metallic",
+"platforms": ["windows-x64", "macos-arm64", "linux-x64", "macos-x64", "windows-arm64"],
+"procedural": false,
+"processingDate": "2026-09-02T07:10:15.038870+00:00",
+"purePbr": true,
+"sexualizedContent": false,
+"shaders": ["[principled]"],
+"textureCount": 4.0,
+"textureResolutionMax": 2048.0,
+"textureResolutionMin": 2048.0,
+"textureSizeMeters": 1.0,
+"uv": false,
+"validatedManufacturer": true,
+"validatedManufacturerActor": "no_data",
+"validatedManufacturerDate": "2026-09-02T07:09:19.910997+00:00"
+},
+"displayName": "Book cover design",
+"downloaded": 0.0,
+"files": [{
+"created": "2026-09-02T09:10:00.939520+02:00",
+"downloadUrl": "https://www.blendkit.com/api/v1/downloads/be95a930-ab26-4f18-9fd6-57490770c993/",
+"fileThumbnail": "",
+"fileThumbnailLarge": "",
+"fileType": "blend",
+"fileUploadSize": 8428723.0,
+"filename": "assets/c3d7ba50007a45d0a1a98bad9ec1dcec/files/blend_eaee237d-d94b-4f0a-99b6-91a26b1f22ba.blend",
+"modified": "2026-09-02T09:10:00.939534+02:00",
+"resolution": 0.0,
+"thumbnailLargeUrlNonsquared": "",
+"thumbnailLargeUrlNonsquaredWebp": "",
+"thumbnailMiddleUrl": "",
+"thumbnailMiddleUrlWebp": "",
+"thumbnailSmallUrl": "",
+"thumbnailSmallUrlWebp": "",
+"url": ""
+}, {
+"created": "2026-09-02T09:10:14.622477+02:00",
+"downloadUrl": "https://www.blendkit.com/api/v1/downloads/d2fc5df8-7b9e-4347-b420-c5feed32dac8/",
+"fileThumbnail": "",
+"fileThumbnailLarge": "",
+"fileType": "resolution_0_5K",
+"fileUploadSize": 316448.0,
+"filename": "assets/c3d7ba50007a45d0a1a98bad9ec1dcec/files/resolution_0_5K_21002bee-a731-4652-8b80-a974368b0086.blend",
+"modified": "2026-09-02T09:10:14.622489+02:00",
+"resolution": 0.0,
+"thumbnailLargeUrlNonsquared": "",
+"thumbnailLargeUrlNonsquaredWebp": "",
+"thumbnailMiddleUrl": "",
+"thumbnailMiddleUrlWebp": "",
+"thumbnailSmallUrl": "",
+"thumbnailSmallUrlWebp": "",
+"url": ""
+}, {
+"created": "2026-09-02T09:10:13.758460+02:00",
+"downloadUrl": "https://www.blendkit.com/api/v1/downloads/e5a0cbd4-78e9-4ca5-a9fd-a1876bbd08de/",
+"fileThumbnail": "",
+"fileThumbnailLarge": "",
+"fileType": "resolution_1K",
+"fileUploadSize": 681839.0,
+"filename": "assets/c3d7ba50007a45d0a1a98bad9ec1dcec/files/resolution_1K_9f26843e-7cd4-4566-80b6-52f8945232a9.blend",
+"modified": "2026-09-02T09:10:13.758473+02:00",
+"resolution": 0.0,
+"thumbnailLargeUrlNonsquared": "",
+"thumbnailLargeUrlNonsquaredWebp": "",
+"thumbnailMiddleUrl": "",
+"thumbnailMiddleUrlWebp": "",
+"thumbnailSmallUrl": "",
+"thumbnailSmallUrlWebp": "",
+"url": ""
+}, {
+"created": "2026-09-02T09:10:12.663655+02:00",
+"downloadUrl": "https://www.blendkit.com/api/v1/downloads/1058dae3-1a51-4818-b026-31f4d8e466ba/",
+"fileThumbnail": "",
+"fileThumbnailLarge": "",
+"fileType": "resolution_2K",
+"fileUploadSize": 1633518.0,
+"file_name": "C:\\Users\\mingibag\\Documents\\.Trabalho de TCC JOGO\\ti-tech-issues\\ti-tech-issues--for-hire!\\MainMenu\\assets\\materials\\book-cover-desig_c3d7ba50-007a-45d0-a1a9-8bad9ec1dcec\\book-cover-design_2K_486190da-be4a-4978-8dbd-4c30eb26c077.blend",
+"filename": "assets/c3d7ba50007a45d0a1a98bad9ec1dcec/files/resolution_2K_486190da-be4a-4978-8dbd-4c30eb26c077.blend",
+"modified": "2026-09-02T09:10:12.663670+02:00",
+"resolution": 0.0,
+"thumbnailLargeUrlNonsquared": "",
+"thumbnailLargeUrlNonsquaredWebp": "",
+"thumbnailMiddleUrl": "",
+"thumbnailMiddleUrlWebp": "",
+"thumbnailSmallUrl": "",
+"thumbnailSmallUrlWebp": "",
+"url": "https://assets.blendkit.com/assets/c3d7ba50007a45d0a1a98bad9ec1dcec/files/resolution_2K_486190da-be4a-4978-8dbd-4c30eb26c077.blend?verify=1795730159-P1igbGkHUqWBrvJ0%2F%2Fqdy8ovoMyCnpLt4jtOHk9eLYI%3D"
+}, {
+"created": "2026-09-01T09:26:47.999467+02:00",
+"downloadUrl": "https://www.blendkit.com/api/v1/downloads/41da6d7e-8802-474d-a6d3-cb32e85b546f/",
+"fileThumbnail": "https://public.blenderkit.com/thumbnails/assets/c3d7ba50007a45d0a1a98bad9ec1dcec/files/thumbnail_8a707987-1f3f-4c2b-921e-95da4ec4913b.png.96x96_q85_crop-%2C.png",
+"fileThumbnailLarge": "https://public.blenderkit.com/thumbnails/assets/c3d7ba50007a45d0a1a98bad9ec1dcec/files/thumbnail_8a707987-1f3f-4c2b-921e-95da4ec4913b.png.1024x1024_q85_crop-%2C.png",
+"fileType": "thumbnail",
+"fileUploadSize": 1119739.0,
+"filename": "assets/c3d7ba50007a45d0a1a98bad9ec1dcec/files/thumbnail_8a707987-1f3f-4c2b-921e-95da4ec4913b.png",
+"modified": "2026-09-01T09:26:47.999489+02:00",
+"resolution": 0.0,
+"thumbnailLargeUrlNonsquared": "https://public.blenderkit.com/thumbnails/assets/c3d7ba50007a45d0a1a98bad9ec1dcec/files/thumbnail_8a707987-1f3f-4c2b-921e-95da4ec4913b.png.1024x1024_q85.png",
+"thumbnailLargeUrlNonsquaredWebp": "https://public.blenderkit.com/thumbnails/assets/c3d7ba50007a45d0a1a98bad9ec1dcec/files/thumbnail_8a707987-1f3f-4c2b-921e-95da4ec4913b.png.1024x1024_q85.png.webp?webp_generated=1788333099",
+"thumbnailMiddleUrl": "https://public.blenderkit.com/thumbnails/assets/c3d7ba50007a45d0a1a98bad9ec1dcec/files/thumbnail_8a707987-1f3f-4c2b-921e-95da4ec4913b.png.512x512_q85_crop-%2C.png",
+"thumbnailMiddleUrlWebp": "https://public.blenderkit.com/thumbnails/assets/c3d7ba50007a45d0a1a98bad9ec1dcec/files/thumbnail_8a707987-1f3f-4c2b-921e-95da4ec4913b.png.512x512_q85_crop-%2C.png.webp?webp_generated=1788333099",
+"thumbnailSmallUrl": "https://public.blenderkit.com/thumbnails/assets/c3d7ba50007a45d0a1a98bad9ec1dcec/files/thumbnail_8a707987-1f3f-4c2b-921e-95da4ec4913b.png.256x256_q85_crop-%2C.png",
+"thumbnailSmallUrlWebp": "https://public.blenderkit.com/thumbnails/assets/c3d7ba50007a45d0a1a98bad9ec1dcec/files/thumbnail_8a707987-1f3f-4c2b-921e-95da4ec4913b.png.256x256_q85_crop-%2C.png.webp?webp_generated=1788333099",
+"url": ""
+}],
+"filesSize": 11894.0,
+"id": "c3d7ba50-007a-45d0-a1a9-8bad9ec1dcec",
+"isForSale": false,
+"isFree": true,
+"isPrivate": false,
+"lastAnimatedThumbnailUpload": null,
+"lastBlendUpload": "2026-09-02T07:10:00.939520+00:00",
+"lastGltfGodotUpload": null,
+"lastGltfUpload": null,
+"lastPhotoThumbnailUpload": null,
+"lastResolutionUpload": "2026-09-02T07:10:14.622477+00:00",
+"lastThumbnailUpload": "2026-09-01T07:26:47.999467+00:00",
+"lastUserInteraction": "2026-09-01T09:26:55.930390+02:00",
+"lastVideoUpload": null,
+"lastZipFileUpload": "",
+"last_upload": "2026-09-02T07:10:00.939520+00:00",
+"license": "royalty_free",
+"max_resolution": 2048.0,
+"name": "Book cover design",
+"pk": 253452.0,
+"ratingsAverage": {
+"bookmarks": 1.0,
+"quality": 5.0,
+"virtualPrice": null,
+"workingHours": 0.5
+},
+"ratingsCount": {
+"bookmarks": 3.0,
+"quality": 1.0,
+"virtualPrice": 0.0,
+"workingHours": 1.0
+},
+"ratingsMedian": {
+"bookmarks": 1.0,
+"quality": 5.0,
+"virtualPrice": null,
+"workingHours": 0.5
+},
+"ratingsSum": {
+"bookmarks": 3.0,
+"quality": 5.0,
+"score": 25.0,
+"virtualPrice": null,
+"workingHours": 0.5
+},
+"resolution": "resolution_2K",
+"score": 25.0,
+"showMarketingLabels": true,
+"sourceAppName": "blender",
+"sourceAppVersion": "5.1.1",
+"tags": ["Book", "cover", "design"],
+"texture_size_meters": 1.0,
+"thumbnail": "thumbnail_8a707987-1f3f-4c2b-921e-95da4ec4913b.png.512x512_q85_crop-%2C.png.webp",
+"thumbnailLargeUrl": "https://public.blenderkit.com/thumbnails/assets/c3d7ba50007a45d0a1a98bad9ec1dcec/files/thumbnail_8a707987-1f3f-4c2b-921e-95da4ec4913b.png.1024x1024_q85_crop-%2C.png",
+"thumbnailLargeUrlNonsquared": "https://public.blenderkit.com/thumbnails/assets/c3d7ba50007a45d0a1a98bad9ec1dcec/files/thumbnail_8a707987-1f3f-4c2b-921e-95da4ec4913b.png.1024x1024_q85.png",
+"thumbnailLargeUrlNonsquaredWebp": "https://public.blenderkit.com/thumbnails/assets/c3d7ba50007a45d0a1a98bad9ec1dcec/files/thumbnail_8a707987-1f3f-4c2b-921e-95da4ec4913b.png.1024x1024_q85.png.webp?webp_generated=1788333099",
+"thumbnailLargeUrlWebp": "https://public.blenderkit.com/thumbnails/assets/c3d7ba50007a45d0a1a98bad9ec1dcec/files/thumbnail_8a707987-1f3f-4c2b-921e-95da4ec4913b.png.1024x1024_q85_crop-%2C.png.webp?webp_generated=1788333099",
+"thumbnailMiddleUrl": "https://public.blenderkit.com/thumbnails/assets/c3d7ba50007a45d0a1a98bad9ec1dcec/files/thumbnail_8a707987-1f3f-4c2b-921e-95da4ec4913b.png.512x512_q85_crop-%2C.png",
+"thumbnailMiddleUrlNonsquared": "https://public.blenderkit.com/thumbnails/assets/c3d7ba50007a45d0a1a98bad9ec1dcec/files/thumbnail_8a707987-1f3f-4c2b-921e-95da4ec4913b.png.512x512_q85.png",
+"thumbnailMiddleUrlNonsquaredWebp": "https://public.blenderkit.com/thumbnails/assets/c3d7ba50007a45d0a1a98bad9ec1dcec/files/thumbnail_8a707987-1f3f-4c2b-921e-95da4ec4913b.png.512x512_q85.png.webp?webp_generated=1788333099",
+"thumbnailMiddleUrlWebp": "https://public.blenderkit.com/thumbnails/assets/c3d7ba50007a45d0a1a98bad9ec1dcec/files/thumbnail_8a707987-1f3f-4c2b-921e-95da4ec4913b.png.512x512_q85_crop-%2C.png.webp?webp_generated=1788333099",
+"thumbnailSmallUrl": "https://public.blenderkit.com/thumbnails/assets/c3d7ba50007a45d0a1a98bad9ec1dcec/files/thumbnail_8a707987-1f3f-4c2b-921e-95da4ec4913b.png.256x256_q85_crop-%2C.png",
+"thumbnailSmallUrlNonsquared": "https://public.blenderkit.com/thumbnails/assets/c3d7ba50007a45d0a1a98bad9ec1dcec/files/thumbnail_8a707987-1f3f-4c2b-921e-95da4ec4913b.png.256x256_q85.png",
+"thumbnailSmallUrlNonsquaredWebp": "https://public.blenderkit.com/thumbnails/assets/c3d7ba50007a45d0a1a98bad9ec1dcec/files/thumbnail_8a707987-1f3f-4c2b-921e-95da4ec4913b.png.256x256_q85.png.webp?webp_generated=1788333099",
+"thumbnailSmallUrlWebp": "https://public.blenderkit.com/thumbnails/assets/c3d7ba50007a45d0a1a98bad9ec1dcec/files/thumbnail_8a707987-1f3f-4c2b-921e-95da4ec4913b.png.256x256_q85_crop-%2C.png.webp?webp_generated=1788333099",
+"thumbnailXlargeUrl": "https://public.blenderkit.com/thumbnails/assets/c3d7ba50007a45d0a1a98bad9ec1dcec/files/thumbnail_8a707987-1f3f-4c2b-921e-95da4ec4913b.png.2048x2048_q85_crop-%2C.png",
+"thumbnailXlargeUrlNonsquared": "https://public.blenderkit.com/thumbnails/assets/c3d7ba50007a45d0a1a98bad9ec1dcec/files/thumbnail_8a707987-1f3f-4c2b-921e-95da4ec4913b.png.2048x2048_q85.png",
+"thumbnailXlargeUrlNonsquaredWebp": "https://public.blenderkit.com/thumbnails/assets/c3d7ba50007a45d0a1a98bad9ec1dcec/files/thumbnail_8a707987-1f3f-4c2b-921e-95da4ec4913b.png.2048x2048_q85.png.webp?webp_generated=1788333099",
+"thumbnailXlargeUrlWebp": "https://public.blenderkit.com/thumbnails/assets/c3d7ba50007a45d0a1a98bad9ec1dcec/files/thumbnail_8a707987-1f3f-4c2b-921e-95da4ec4913b.png.2048x2048_q85_crop-%2C.png.webp?webp_generated=1788333099",
+"thumbnail_small": "thumbnail_8a707987-1f3f-4c2b-921e-95da4ec4913b.png.256x256_q85_crop-%2C.png.webp",
+"tooltip_data": {
+"aname": "Book cover design",
+"author_text": "by Md. Monjur Rahman",
+"base_price_bg_color": [0.7, 0.7, 0.7, 0.6],
+"base_price_color": [1.0, 1.0, 1.0, 0.9],
+"base_price_text": "",
+"quality": "5",
+"user_price_bg_color": [0.7, 0.7, 0.7, 0.6],
+"user_price_color": [1.0, 1.0, 1.0, 0.9],
+"user_price_text": ""
+},
+"url": "https://www.blendkit.com/api/v1/assets/c3d7ba50-007a-45d0-a1a9-8bad9ec1dcec/",
+"verificationStatus": "validated",
+"versionNumber": 1.0,
+"videoLink": "",
+"webpGeneratedTimestamp": 1788333099.0
+},
+"blenderkit": {
+"asset_base_id": "3acfd55d-6ea3-430f-a6fa-2bc5b474b2cf",
+"category": 22.0,
+"description": "Book cover design featuring navy blue ocean wave and a small sailing ship.",
+"has_thumbnail": 1.0,
+"id": "c3d7ba50-007a-45d0-a1a9-8bad9ec1dcec",
+"is_private": 1.0,
+"is_procedural": 0.0,
+"name": "Book cover design",
+"name_changed": 1.0,
+"name_old": "Book cover design",
+"node_count": 14.0,
+"pbr": 1.0,
+"report": "",
+"shaders": "principled, ",
+"tags": "Book, cover, design",
+"texture_count": 4.0,
+"texture_resolution_max": 2048.0,
+"texture_resolution_min": 2048.0,
+"thumbnail": "F:\\material\\book cover\\New folder\\render.png",
+"thumbnail_generating_state": "",
+"total_megapixels": 16.0,
+"upload_state": "Preparing upload...",
+"uploading": 0.0,
+"verification_status": 2.0
+}
+}
+metadata/_gltf_primary_texture_coord = 1
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_mifhy"]
+_surfaces = [{
+"aabb": AABB(-0.66722196, -0.1836018, -0.66722196, 1.1716919, 0.15414616, 1.3344439),
+"format": 34896613377,
+"index_count": 300,
+"index_data": PackedByteArray("AAABAAIAAwACAAEAAAAEAAEABAADAAEABQAAAAIAAAAGAAQABQACAAcAAwAHAAIABQAIAAAAAAAIAAYABQAJAAgABAAGAAoABAAKAAwABAAMAAMAEAAKAAYADwAGAAgADwAQAAYAEAANAAoADAAKAA0AEwANABAADAANABMADAADAAMADgAPAAgADgAIAAkAEgAQAA8AEwAQABIAEQAPAA4AEgAPABEACwAOAAkAEQAOAAsAFAASABEACwAJAAUAFAAWABIAFgATABIAFQAUABEAFgAUABUAFQARAAsAFgAYABMAFgAVABgAGAAVABgACwAVABUAGAAVABUAFQALACIAIwAYABgAFQAjABgAGAAjABMAFQAiACQAFQAkACMAJAAcACMAJAAaABwAJAAiABoAGgAlABwAJQAjABwAGgAiACUAEwAjABkAGQAjACUAIgAdACUAGQAlAB0AIgAbAB0AGwAZAB0AIgAeABsAGwAeABkAIgALAB4AEwAZACYAHgAmABkAHgALACcAJwAmAB4AJwALAAUAEwAmACgAEwAoAAwAJgAnACkAJwAFACkAJgApACgABQAfACkAKAApAB8ADAAoAAMABQAqAB8AKAAfABcAKgAFAAcAAwAHAAMAIAAXAB8AIAAoABcAIAAfACEAHwAqACEAKwAgACEAKwAhACoALAAgACsALAAoACAALAArACoAAwAoACwALAAqAC0AAwAsAC4ALgAsAC0ALgAtAC8AAwAuAC8AKgAvAC0AAwAvAAcAKgAHAC8AAwAHAAcAKgAHAAcA"),
+"lods": [0.06818424, PackedByteArray("AAABAAIAAwACAAEAAAAEAAEABAADAAEABQAAAAIAAAAGAAQABQACAAcAAwAHAAIABQAIAAAAAAAIAAYABQAJAAgABAAGAAoACwAJAAUABAAMAAMABAAKAAwADAAKAA0ADgAIAAkACwAOAAkADgAPAAgADwAGAAgAEAAKAAYADwAQAAYAEAANAAoAEQAPAA4AEQAOAAsAEgAQAA8AEgAPABEAEwANABAAEwAQABIADAANABMAFAASABEAFQARAAsAFQAUABEAFAAWABIAFgAUABUAFgATABIAEwAXAAwADAAXAAMAFgAYABMAFgAVABgAEwAYABkAEwAZABcAFQAaABgAFQAbABoAFQALABsAGgAcABgAGQAYABwAGgAbABwAGQAcAB0AGwAdABwAGwAZAB0AGwALAB4AGwAeABkAGQAeABcAHgALAAUABQAfAB4AFwAeAB8ABQAHAB8AIAAXAB8AAwAXACAAAwAgAAcAIAAfACEAHwAHACEAIAAhAAcA")],
+"name": "Book cover design",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 48,
+"vertex_data": PackedByteArray("AAC7yP//AAAAAP//AAAAAAAA/////wAAM/T//wAAAAAAALvIAAAAAA7zu8j//wAAHwuOviQLAAAz9P////8AAB8Ljr7a9AAA6fSOvtr0AADp9I6+JAsAAA7zQzf//wAADvO7yAAAAADp9HBBJAsAAOn0cEHa9AAAHwtwQdr0AAAfC3BBJAsAAAAAQzf//wAAAABDNwAAAAAO80M3AAAAAAAAAAD//wAAM/QAAP//AAAAAAAAAAAAAP//+68AAAAAM/QAAAAAAAD//wNQAAAAACT4SA///wAAn/5JN///AAAk+EgPAAAAAJ/+STcAAAAA//8DUP//AAD///uv//8AAJ/+tcgAAAAAn/61yP//AABi+/sg//8AAP/16gMAAAAA//XqA///AABi+/sgAAAAAP//xHIAAAAA///Ecv//AAD//zqNAAAAAP//Oo3//wAAYvsD3///AABi+wPfAAAAACT4tvAAAAAAJPi28P//AAD/9RT8AAAAAP/1FPz//wAA")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_w7lsv"]
+resource_name = "mainMenuBG1_Cube_001"
+_surfaces = [{
+"aabb": AABB(-0.66722196, -0.1836018, -0.66722196, 1.1716919, 0.15414616, 1.3344439),
+"attribute_data": PackedByteArray("VafdqjzP//8pp8asbNv/3ymn3aps2///VafGrDzP/99ophmrPM8MnDumxqxs2/9/O6YZq2zbDJxopsasPM//fzumGatu3q6efKbdqu3S/59opuCqe9Xun8mm3apav/+f3aYZqwvDDJzdpuCqzLzunwmnGavYs66e/ab2ql+2dJ8Jpxmr2rYMnN2mxqwLw/9/CafGrNq2/39dkP//79//vyL0w4v///+fIvT//////79dkMOL79//nxWnRqwLwwycKae9rDzPDJwVp8asPM8MnCmnT6wLwwycI6iKrAvD8cPCp8as7dL/v66niqw8z/HDgaeKrG7eUMGup8Ose9UPwA+oxqxav/+/T6iKrNizUMFDqK6sX7aKwCOow6zMvA/ArqfdqjzP/9+Bp4qsbNvxw4Gn3aps2//fT6jdqtq2/98jqN2qC8P/30+oiqzatvHDVafGrNq2//+Bp92qC8P/34GnxqwLw///Vafdqtq2/9+2pN2qC8P/fzCj8qoLwwycMKPdqgvDDJylpPKqC8P/fzum3ao8z//ftqTyqjzP8cO2pN2qPM/xwyum8qo8z//fO6bGrDzP//8rprGsPM///zTzmoxIkv+/spEw/1ey/5+ykZqMV7L/vzTzMP9Ikv+fTv9ylgvDDJyc+qKpPM//f5z6cpY8zwycTv+iqQvD/3/r9aKpC8P//5z6yZQ8z//fnPqiqTzP///r9cmUC8P/3///k48Lw//fTfvDojzP8cNN+5OPPM//3///w6ILw/HDKadGrDzP8cMVp86rC8PxwymnxasLw/HDFac9rDzP8cMwo8asC8Pxw6WksawLw//ftqTGrAvD/98wo7GsC8Pxw6Wk8qoLw///tqTdqgvD//+2pMasPM8MnCumsaw8z/9/O6bGrDzP/3+2pLGsPM8MnEapxqzYs66eJanGrF+2dJ9Gqd2q2LNQwSWp3apftorAT6jdql+2dJ9vqN2qzLzun0+oxqxftorAb6jGrMy8D8BvqN2qzLzun4Ooxqxav/+/b6jGrMy8D8CDqN2qWr//nyWpxqxu3lDB5KjGrHvVD8Alqd2qbt6unuSo3ap71e6f5KjGrHvVD8DQqN2q7dL/n+So3ap71e6f0KjGrO3S/7/QqMas7dL/v4Oo3apav/+f0Kjdqu3S/5+DqMasWr//v1am6aq317+fP6YHq0ndFp9Ipvaq6Nt0n5im3ao8z/+frabdqgvD/5/vpumqkLq/nwanB6v+tBaf3qfGrDzP/7+Op66s6NuKwIWnnaxJ3ejAnKe7rLfXP8Dzp8asC8P/v0yonaz+tOjANai7rJC6P8ArpvKqPM//3zum3ao8z//ftqTGrAvD/9+lpLGsC8P/3zWp3ar+tOjANanGrP60Fp81qcas/rQWnzWp3ar+tOjAXajGrJC6P8BdqN2qkLq/n12o3aqQur+fXajGrJC6P8AUqd2qSd0WnxSpxqxJ3ejAFKnGrEnd6MAEqd2q6Nt0nxSp3apJ3RafBKnGrOjbisAEqcas6NuKwPao3aq317+fBKndqujbdJ/2qMast9c/wPaoxqy31z/A9qjdqrfXv5+0qMasPM//v7So3ao8z/+fn6jGrAvD/7+fqN2qC8P/n8Ook7ZXsv+/w6iTttizrp7DqJO22LNQwcOok7ZXsv+fw6iTtm7eUMHDqJO279//n8Ook7bv3/+/w6iTtm7erp4="),
+"format": 34896613431,
+"index_count": 300,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUAbgAEAAYAbgAGAAgAbgAIAG8AbgBvAHAABABuAAkACQBuAAoABAAJAHEAcgAEAHEAcgAMAAQACwAMAHIAcwAMAAsAcwALAA0ADgAMAHMADgBzAHQAdABzAA8ADAAOABAAEAARAAwAEAASABEAEwAUABUAEwAWABQAFwAYABkAFwAaABgAGwB1AB0AHQB1AB4AHQAeACUAJAAdACUAJAAlACYAHgB1AHYAHgB2AHcAdgB1AB8AdgAfAHgAHwB1ABwAGwB5AHUAGwAgAHkAJwAbACgAJwApABsAKQB6ABsAGwB6ACAAegApACEAIAB6AHsAewB6ACIAIAB7ACMAKgArACwAKgAtACsALgAvADAALgAxAC8AMgAzADQAMgA1ADMAOAA5ADoAOAA7ADkAPAA9AD4APAA/AD0AQABBAEIAQABDAEEARABFAEYARABHAEUANgB8AH0ANgA3AHwASABJAEoASABLAEkATABNAE4ATABPAE0AUgBTAFQAUgBVAFMAfgBQAFEAfgB/AFAAVgCAAFgAVgCBAIAAggBZAIMAggBXAFkAWgCEAFwAWgCFAIQAhgBdAIcAhgBbAF0AXgBfAGAAXgBhAF8AYgCIAGQAYgCJAIgAigCLAIwAigCNAIsAjgCPAJAAjgCRAI8AkgBlAJMAkgBjAGUAZgBnAGgAZgBpAGcAlABsAGoAlACVAGwAlgCVAJQAlgCXAJUAlwCWAGsAawCWAG0AmACZAJoAmACbAJkAnACdAJ4AnACfAJ0A"),
+"lods": [0.06818424, PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUABAAIAAkACQAIAAoABAAJAAsACwAMAAQADQAMAAsADgAMAA0ADgANAA8AEAARAAwAEAASABEAEwAUABUAEwAWABQAFwAYABkAFwAaABgAGwAcAB0AHQAcAB4AHgAcAB8AGwAgABwAGwAhACAAIAAhACIAIAAiACMAJAAdACUAJAAlACYAJwAbACgAJwApABsAKgArACwAKgAtACsALgAvADAALgAxAC8AMgAzADQAMgA1ADMANgA1ADIANgA3ADUAOAA5ADoAOAA7ADkAPAA9AD4APAA/AD0AQABBAEIAQABDAEEARABFAEYARABHAEUASABJAEoASABLAEkATABNAE4ATABPAE0ATgBNAFAATgBQAFEAUgBTAFQAUgBVAFMAVgBXAFgAVwBZAFgAWgBbAFwAWwBdAFwAXgBfAGAAXgBhAF8AYgBjAGQAYwBlAGQAZgBnAGgAZgBpAGcAagBrAGwAbQBrAGoA")],
+"material": SubResource("StandardMaterial3D_m850q"),
+"name": "Book cover design",
+"primitive": 3,
+"uv_scale": Vector4(2.2142045, 2.0121744, 1.75, 2),
+"vertex_count": 160,
+"vertex_data": PackedByteArray("AAC7yP//VNUAAP//AABU1QAA/////1TVAAC7yAAAVNUO87vI///xwQAA/////x7AM/T/////dcMAALvI////vzP0/////3XD///7r///4buf/rXI//9Qu///A1D//xzEDvNDN///Ar6f/kk3//+txDP0AAD//5q8JPhID////+Uz9AAA//+avAAAQzf//+C/AAAAAP///78z9P//AAD//wAA////////AAD//wAA//8z9P///////w7zQzf/////6fSOvtr0//8O87vI/////+n0cEHa9P//DvNDNwAA//////uvAAD//w7zu8gAAP//M/T//wAA//+f/rXIAAD/////A1AAAP//M/QAAAAA//8k+EgPAAD//5/+STcAAP//AAC7yAAA//8z9P//AAD//wAA//8AAP//AAAAAAAA//8AAEM3AAD//zP0AAAAAP//AAAAAP//VNUAAEM3AABU1QAAQzf//1TVAAAAAAAAVNUAAEM3/////+n0cEHa9P//DvNDN/////8fC3BB2vT//wAAu8gAAP//6fSOviQL//8O87vIAAD//x8Ljr4kC///AAC7yP//jfwfC46+2vSN/AAAAAAAAP//M/QAAP////8z9AAAAAD//wAAAAD/////6fRwQdr0/78fC46+2vT/v+n0jr7a9P+/HwtwQdr0/78fC3BB2vRU1R8Ljr4kC1TVHwuOvtr0VNUfC3BBJAtU1R8LcEEkC///6fSOviQL//8fC46+JAv//+n0cEEkC///DvO7yAAA///p9HBBJAv//w7zQzcAAP//6fSOviQL//8O80M3AAD//x8LcEEkC///AABDNwAA///p9HBBJAv//x8LcEHa9Ir8AABDN///ivwO87vI/////x8Ljr7a9P//AAC7yP/////p9I6+2vT//zP0AAD///T3JPhID///l+4z9AAAAAD09yT4SA8AAJfuJPhID///1MOf/kk3//9JxST4SA8AANTDn/5JNwAAScWf/kk3//+kzP//A1AAAKTMn/5JNwAApMz//wNQ//+kzDP0//8AAPT3n/61yAAAB+sz9P/////095/+tcj//wfrn/61yAAASN////uv//9I35/+tcj//0jf///7rwAASN////uvAABU1f//A1D//1TV///7r///VNX//wNQAABU1WL7A9///3u3//UU/P//vaMk+Lbw///+mf//Oo3///+////Ecv///79i+/sg//+DyP/16gP//0Hc//86jQAA//8k+LbwAAD////1FPwAAP//YvsD3wAA/////8RyAAD////16gMAAP//Yvv7IAAA//8fC46+JAuM/AAAu8gAAIz8AABDNwAAivwfC3BBJAuK/P/16gMAAPT3//XqA///9Pf/9eoD//+X7v/16gMAAJfuYvv7IAAA1MNi+/sg///Uw2L7+yD//0nFYvv7IAAAScX/9RT8///09//1FPwAAPT3//UU/AAAl+4k+Lbw//+X7v/1FPz//5fuJPi28AAAl+4k+LbwAAAy7mL7A9///zLuJPi28P//Mu5i+wPfAAAy7mL7A98AAAfrYvsD3///B+v//zqNAABU1f//Oo3//1TV///EcgAAVNX//8Ry//9U1TP0AAAAAP+/M/QAAP///78z9AAAAAD/vzP0AAD///+/M/T//wAA/78z9P//////vzP0//8AAP+/M/T//////79UVaqqVFWqqlRVqqpUVaqq/3//f/9//3//f/9//3//f/9//3//f/9//3//f/9//3//f/9//3//f/9//3//f/9//3//f/9//3//f/9//3//v/9//7//f/+//3//v///Vrv//1a7//9Wu/7/qETHwMdA/z//v+tD6sPwQPDAbMJtQvxB+8ECxQNFN2A24KtDq8MXQBfA8EDwwP8//78XwBhA/z//vwLFA0VU1VTVVNVU1VTVVNVU1VTV/3+hvP9/obz/f6G8/3+hvKG8//+hvP//obz//6G8///dwUP83cFD/P9//z//f/8//3//P/9//z//f/9//3//f/9//3//f/9/VNVU1VTVVNVU1VTVVNVU1f8//7//P/+//z//v/8//7///6jE//+oxP//qMSoRP9//39cw/9/XMP/f1zD/39cw0Z8Ir5GfCK+/39dQ/9/XUP/f11D/39dQ2iINERgkbBIaIg0RGCRsEgRGd1N3htCSBEZ3U3eG0JIfCQGN3wkBjd8JAY3fCQGN8s7aQimNbEUyztpCKY1sRQQMN4fEDDeHxAw3h8QMN4fqiqqKqoqqiqqKqoqqiqqKv9//3//f/9//3//f/9//3//f/9//3//f/9//38uwC9AWcxaTF7PXk+G1odW/z//v0dAR8BnT2bP3MFE/NzBRPxHfCO+R3wjvmiINERoiDREYJGwSGCRsEgRGd1NERndTd4bQkjeG0JIyztpCMs7aQhPN2ARTzdgEU83YBFPN2ARIDe/ESA3vxEgN78RIDe/EaY1sRSmNbEUqiqqKqoqqiqqKqoqqiqqKv///3////9/////f////3////9/////f////3////9/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_mifhy")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rc8so"]
+size = Vector3(1.1716919, 0.15414616, 1.3344439)
+
+[node name="Livro" type="RigidBody3D" unique_id=1376500195]
+transform = Transform3D(-0.95832527, 0, -0.2856798, 0, 1, 0, 0.2856798, 0, -0.95832527, 0.06801567, 0.12585309, 0.46888852)
+script = ExtResource("1_08k3j")
+obj_vars = SubResource("Resource_2r0jt")
+
+[node name="livroMesh" type="MeshInstance3D" parent="." unique_id=1571243194]
+transform = Transform3D(0.38899997, 0, 1.4901161e-08, 0, 0.38899997, 0, -1.4901161e-08, 0, 0.38899997, 0, 0, 0)
+mesh = SubResource("ArrayMesh_w7lsv")
+metadata/extras = {
+"material_mapping": {
+"0": {
+"index": 0.0,
+"type": "SLOT"
+}
+}
+}
+
+[node name="LivroCol" type="CollisionShape3D" parent="." unique_id=2000703097]
+transform = Transform3D(0.38899997, 0, 1.4901161e-08, 0, 0.38899997, 0, -1.4901161e-08, 0, 0.38899997, -0.031655267, -0.041439667, 1.2125971e-09)
+shape = SubResource("BoxShape3D_rc8so")

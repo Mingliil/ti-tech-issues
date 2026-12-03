@@ -5,7 +5,6 @@
 [resource]
 script = ExtResource("1_nce8v")
 part_name = "CPU-COMUN"
-description = "cpualeatoria"
 has_integrated_graphics = true
 has_os = false
 metadata/_custom_type_script = "uid://b8erehsmp0olu"

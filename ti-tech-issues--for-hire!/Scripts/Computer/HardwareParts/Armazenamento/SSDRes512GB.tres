@@ -7,5 +7,4 @@ script = ExtResource("1_gxjt3")
 part_name = "SSD"
 part_type = 6
 capacity_gb = 512
-has_os = false
 metadata/_custom_type_script = "uid://b8erehsmp0olu"

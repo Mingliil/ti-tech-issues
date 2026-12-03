@@ -6,7 +6,7 @@
 script = ExtResource("1_i2mwo")
 part_name = "PlacaMaeGenerica"
 part_type = 0
-description = "Uma Placa MaeGenerica"
 memory_type = "DDR5"
+has_video_output = true
 has_os = false
 metadata/_custom_type_script = "uid://b8erehsmp0olu"

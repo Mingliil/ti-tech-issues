@@ -69,6 +69,21 @@ size = Vector3(1.0209961, 1.2363281, 1)
 [sub_resource type="BoxShape3D" id="BoxShape3D_86ap7"]
 size = Vector3(0.39501953, 0.36611938, 0.5739746)
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_g37fg"]
+size = Vector3(0.27355957, 0.36611938, 0.36541748)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kxjxe"]
+size = Vector3(0.501709, 0.51753235, 0.039916992)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hp6cv"]
+size = Vector3(0.14135742, 0.3465767, 0.101501465)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_btoo8"]
+size = Vector3(0.39501953, 0.18013, 0.14001465)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vt36m"]
+size = Vector3(0.63098145, 0.11555481, 0.58013916)
+
 [node name="Gabinete" type="RigidBody3D" unique_id=693493016 node_paths=PackedStringArray("side_panel")]
 collision_layer = 4
 collision_mask = 7
@@ -77,6 +92,7 @@ script = ExtResource("1_k4t46")
 obj_vars = SubResource("Resource_w26xh")
 plugged_in = true
 side_panel = NodePath("painel")
+debug_show_faults = true
 
 [node name="Cube" type="MeshInstance3D" parent="." unique_id=27066992]
 transform = Transform3D(0.5, 0, 0, 0, 0.557, 0, 0, 0, 0.286, 0, 0, 0)
@@ -135,29 +151,29 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.11035156)
 shape = SubResource("BoxShape3D_86ap7")
 
 [node name="Storage1" type="Area3D" parent="." unique_id=1890766213]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.29706025, -0.34456488, -0.10597196)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.14235887, -0.027448058, -0.10597196)
 collision_layer = 8
 collision_mask = 9
 script = ExtResource("2_oum2i")
 accepted_type = 6
+slot_size = Vector3(0.51, 0.285, 0.41)
 
 [node name="ColisãoFonte" type="CollisionShape3D" parent="Storage1" unique_id=1937411164]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.11035156)
-shape = SubResource("BoxShape3D_86ap7")
+shape = SubResource("BoxShape3D_g37fg")
 
 [node name="MB" type="Area3D" parent="." unique_id=397032063]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.29706025, -0.34456488, -0.10597196)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.004393995, -0.02289614, -0.10597196)
 collision_layer = 8
 collision_mask = 9
 script = ExtResource("2_oum2i")
 accepted_type = 0
 
-[node name="ColisãoFonte" type="CollisionShape3D" parent="MB" unique_id=186505068]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.11035156)
-shape = SubResource("BoxShape3D_86ap7")
+[node name="Colisãomb" type="CollisionShape3D" parent="MB" unique_id=186505068]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.23909774, 0.07570648, -0.15667725)
+shape = SubResource("BoxShape3D_kxjxe")
 
 [node name="Ram" type="Area3D" parent="." unique_id=2130861686]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.29706025, -0.34456488, -0.10597196)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.11663735, 0.092318386, -0.10597196)
 collision_layer = 8
 collision_mask = 9
 script = ExtResource("2_oum2i")
@@ -165,11 +181,11 @@ accepted_type = 3
 requires = Array[NodePath]([NodePath("../MB")])
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Ram" unique_id=1336126308]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.11035156)
-shape = SubResource("BoxShape3D_86ap7")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.12683105, 0.02560234, -0.12588501)
+shape = SubResource("BoxShape3D_hp6cv")
 
 [node name="gpu" type="Area3D" parent="." unique_id=1587636381]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.29706025, -0.34456488, -0.10597196)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.29706025, 0.06847501, -0.10597196)
 collision_layer = 8
 collision_mask = 9
 script = ExtResource("2_oum2i")
@@ -177,16 +193,47 @@ accepted_type = 4
 requires = Array[NodePath]([NodePath("../MB")])
 
 [node name="ColisãoFonte" type="CollisionShape3D" parent="gpu" unique_id=1865238707]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.11035156)
-shape = SubResource("BoxShape3D_86ap7")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.064159274, -0.10662842)
+shape = SubResource("BoxShape3D_btoo8")
 
 [node name="CPU" type="Area3D" parent="." unique_id=1628270042]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.29706025, -0.34456488, -0.10597196)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.046671182, 0.6436336, 0.016397983)
 collision_layer = 8
 collision_mask = 9
 script = ExtResource("2_oum2i")
 requires = Array[NodePath]([NodePath("../MB")])
 
 [node name="ColisãoFonte" type="CollisionShape3D" parent="CPU" unique_id=1949172270]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.11035156)
-shape = SubResource("BoxShape3D_86ap7")
+shape = SubResource("BoxShape3D_vt36m")
+
+[node name="ControlPower2" type="StaticBody3D" parent="." unique_id=834613953 node_paths=PackedStringArray("pc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.16774821, -0.340033, 0)
+collision_layer = 8
+collision_mask = 11
+script = ExtResource("4_ksbr4")
+action = 2
+pc = NodePath("..")
+obj_vars = SubResource("Resource_ksbr4")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ControlPower2" unique_id=850713162]
+transform = Transform3D(0.10947609, 0, 0, 0, 0.09567164, 0, 0, 0, 0.4338704, 0.43999332, 0.55623007, 0)
+shape = SubResource("BoxShape3D_riqys")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="ControlPower2/CollisionShape3D" unique_id=2081027787]
+mesh = SubResource("BoxMesh_bhunq")
+
+[node name="ControlPower2" type="StaticBody3D" parent="ControlPower2" unique_id=1472282644 node_paths=PackedStringArray("pc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00028538704, -0.340033, 0)
+collision_layer = 8
+collision_mask = 11
+script = ExtResource("4_ksbr4")
+action = 3
+pc = NodePath("../..")
+obj_vars = SubResource("Resource_ksbr4")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ControlPower2/ControlPower2" unique_id=804140822]
+transform = Transform3D(0.10947609, 0, 0, 0, 0.09567164, 0, 0, 0, 0.4338704, 0.43999332, 0.55623007, 0)
+shape = SubResource("BoxShape3D_riqys")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="ControlPower2/ControlPower2/CollisionShape3D" unique_id=1175424074]
+mesh = SubResource("BoxMesh_bhunq")

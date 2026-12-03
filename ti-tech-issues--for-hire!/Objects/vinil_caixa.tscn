@@ -1,0 +1,63 @@
+[gd_scene format=4 uid="uid://df61hsvafvlko"]
+
+[ext_resource type="Script" uid="uid://bmo6vvo4owydb" path="res://Menus/MainMenu/livro.gd" id="1_ihuar"]
+[ext_resource type="Script" uid="uid://c2gxb0hnqpfsv" path="res://Scripts/Interação/RES/ObjOptions.gd" id="2_tcvn8"]
+[ext_resource type="Texture2D" uid="uid://dtubdyqopa56l" path="res://Objects/vinil_81ztay6sN+L._UF1000,1000_QL80_.jpg" id="5_hbroj"]
+
+[sub_resource type="Resource" id="Resource_2r0jt"]
+script = ExtResource("2_tcvn8")
+grabbable = true
+metadata/_custom_type_script = "uid://c2gxb0hnqpfsv"
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ravab"]
+size = Vector3(2, 0.040247593, 2)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xoqeq"]
+resource_name = "Material.001"
+cull_mode = 2
+albedo_texture = ExtResource("5_hbroj")
+roughness = 0.5
+metadata/_gltf_primary_texture_coord = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_lq8fi"]
+_surfaces = [{
+"aabb": AABB(-1, -0.040247593, -1, 2, 0.040247593, 2),
+"format": 34359742465,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAQADAAIAAAAEAAEAAgADAAUAAgAFAAAAAAAGAAQAAAAFAAYABAAHAAEAAQAHAAMABAAGAAcABQADAAcABQAHAAYA"),
+"name": "Material.001",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("AACAvwAAAAAAAIA/AACAPwAAAAAAAIC/AACAvwAAAAAAAIC/AACAv6naJL0AAIC/AACAPwAAAAAAAIA/AACAv6naJL0AAIA/AACAP6naJL0AAIA/AACAP6naJL0AAIC/")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_cltyg"]
+resource_name = "vinil_Plane"
+_surfaces = [{
+"aabb": AABB(-1, -0.040247593, -1, 2, 0.040247593, 2),
+"attribute_data": PackedByteArray("AAAAAAAAgD8AAIA/AAAAAAAAAAAAAAAAAACAPwAAgD8AAAAAAACAPwAAgD8AAAAAAACAPwAAgD8AAAAAAAAAAAAAgD8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAgD8AAAAAAAAAAAAAgD8AAIA/AACAPwAAgD8AAIA/AAAAAAAAgD8AAIA/AACAPwAAgD8AAAAAAACAPwAAAAAAAIA/AACAPwAAAAAAAAAAAAAAAAAAgD8AAAAAAACAPwAAAAAAAAAA"),
+"format": 34359742487,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUA"),
+"material": SubResource("StandardMaterial3D_xoqeq"),
+"name": "Material.001",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("AACAvwAAAAAAAIA/AACAPwAAAAAAAIC/AACAvwAAAAAAAIC/AACAPwAAAAAAAIA/AACAv6naJL0AAIA/AACAP6naJL0AAIC/AACAP6naJL0AAIA/AACAv6naJL0AAIC/AACAPwAAAAAAAIC/AACAv6naJL0AAIC/AACAvwAAAAAAAIC/AACAP6naJL0AAIC/AACAvwAAAAAAAIA/AACAP6naJL0AAIA/AACAPwAAAAAAAIA/AACAv6naJL0AAIA/AACAPwAAAAAAAIA/AACAP6naJL0AAIC/AACAPwAAAAAAAIC/AACAP6naJL0AAIA/AACAvwAAAAAAAIC/AACAv6naJL0AAIA/AACAvwAAAAAAAIA/AACAv6naJL0AAIC//38AAP///z//fwAA////P/9/AAD///8//38AAP///z//f///////v/9///////+//3///////7//f///////v/9//3////8//3//f////z//f/9/////P/9//3////8//////////z//////////P/////////8//////////z8AAP9/////vwAA/3////+/AAD/f////78AAP9/////v////3////+/////f////7////9/////v////3////+/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_lq8fi")
+
+[node name="VinilCaixa" type="RigidBody3D" unique_id=1376500195]
+script = ExtResource("1_ihuar")
+obj_vars = SubResource("Resource_2r0jt")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1043777299]
+transform = Transform3D(0.4, 0, 0, 0, 0.4, 0, 0, 0, 0.4, 0, 0, 0)
+shape = SubResource("BoxShape3D_ravab")
+
+[node name="Plane" type="MeshInstance3D" parent="CollisionShape3D" unique_id=1920744787]
+mesh = SubResource("ArrayMesh_cltyg")

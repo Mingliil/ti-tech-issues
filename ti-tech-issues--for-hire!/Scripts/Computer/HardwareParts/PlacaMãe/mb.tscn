@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://0byr7kl2lm0x"]
+
+[ext_resource type="Script" uid="uid://bkdmldkn5tbpy" path="res://Scripts/Computer/scripts/pc_part.gd" id="1_1vkqp"]
+[ext_resource type="Resource" uid="uid://d2seysjfq8xq" path="res://Scripts/Computer/HardwareParts/PlacaMãe/placaMaeRes1.tres" id="2_wx2n5"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2lge0"]
+size = Vector3(0.6697998, 0.03375244, 0.6591797)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vxxmw"]
+albedo_color = Color(0.81195915, 0.13021314, 0.19507742, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_i6yn8"]
+material = SubResource("StandardMaterial3D_vxxmw")
+size = Vector3(0.6697998, 0.03375244, 0.6591797)
+
+[node name="MB" type="RigidBody3D" unique_id=1656644135]
+collision_layer = 8
+collision_mask = 9
+script = ExtResource("1_1vkqp")
+data = ExtResource("2_wx2n5")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=240273003]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1651001, 0.48312378, 0.17041016)
+shape = SubResource("BoxShape3D_2lge0")
+
+[node name="Cube" type="MeshInstance3D" parent="CollisionShape3D" unique_id=1351125411]
+mesh = SubResource("BoxMesh_i6yn8")

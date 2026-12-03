@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://do1v1pp8ool6x"]
+
+[ext_resource type="Script" uid="uid://c00pjod82xywk" path="res://Menus/bootscreen/boot_screen.gd" id="1_ykcxj"]
+
+[node name="BootScreen" type="Control" unique_id=155297528]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ykcxj")
+
+[node name="BackGround" type="ColorRect" parent="." unique_id=1848297949]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="VBox" type="VBoxContainer" parent="BackGround" unique_id=1761345434]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="Label" type="Label" parent="BackGround/VBox" unique_id=1802007665]
+layout_mode = 2
+
+[node name="Label2" type="Label" parent="BackGround/VBox" unique_id=629917403]
+layout_mode = 2
+
+[node name="ProgressBar" type="ProgressBar" parent="BackGround/VBox" unique_id=1620658917]
+layout_mode = 2
+show_percentage = false
+
+[node name="Status" type="Label" parent="BackGround/VBox" unique_id=976781678]
+layout_mode = 2
+text = "test"
+
+[node name="Fade" type="ColorRect" parent="." unique_id=363778542]
+modulate = Color(0, 0, 0, 1)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
